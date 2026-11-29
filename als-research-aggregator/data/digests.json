@@ -1,5 +1,1015 @@
 [
   {
+    "date": "2026-11-29",
+    "week_of": "November 29, 2026",
+    "digest_number": 47,
+    "weekly_summary": "Unable to generate summary due to API error.",
+    "highlights": [],
+    "categories": {
+      "research": [
+        {
+          "title": "Sandra Bullock's life out of the spotlight as she gives a rare glimpse of her family after withdrawing from the limelight following partner's death, husband's sex addiction",
+          "description": "On Monday, Sandra Bullock gave a rare glimpse into family life as she shared a photo of her and her kids during a trip to Disneyland in Southern California.",
+          "content": "On Monday, Sandra Bullock gave a rare glimpse into family life as she shared a photo of her with her kids during a trip to Disneyland in Southern California.\r\nThe Oscar-winning actress, 62, was with \u2026 [+8656 chars]",
+          "url": "https://www.dailymail.com/tvshowbiz/article-16317471/Sandra-Bullocks-life-limelight.html",
+          "source_name": "Dailymail.com",
+          "source_type": "newsapi",
+          "published_at": "2026-11-28T12:11:54Z",
+          "author": "Ciara Farmer",
+          "image_url": "https://i.dailymail.com/1s/2026/11/24/11/112669591-0-image-a-19_1795518007906.jpg",
+          "is_local_nj": false,
+          "article_id": "2be3ae4c2b9c",
+          "summary": "On Monday, Sandra Bullock gave a rare glimpse into family life as she shared a photo of her and her kids during a trip to Disneyland in Southern California.",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": [
+            {
+              "title": "TANEA \"REBEL\" BROOKS STEPS UP HER LEADERSHIP ROLE, JOINING I AM ALS AS HONORARY BOARD MEMBER FOLLOWING SENATE PASSAGE OF ACT FOR ALS",
+              "url": "https://www.prnewswire.com/news-releases/tanea-rebel-brooks-steps-up-her-leadership-role-joining-i-am-als-as-honorary-board-member-following-senate-passage-of-act-for-als-302910216.html",
+              "digest_date": "2026-10-18"
+            },
+            {
+              "title": "Bigg Boss 20: Mary Kom recalls being suicidal; says she chose to live for her children as they were very young",
+              "url": "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-mary-kom-recalls-being-suicidal-says-she-chose-to-live-for-her-children-as-they-were-very-young/articleshow/134450703.cms",
+              "digest_date": "2026-09-27"
+            },
+            {
+              "title": "Sandra Bullock Told the \u2018Practical Magic 2\u2019 Writers to Use as Much of Her Real Grief as They Wanted, Because It Was Going to Show Up Anyway",
+              "url": "https://thoughtcatalog.com/january-nelson/2026/09/sandra-bullock-told-the-practical-magic-2-writers-to-use-as-much-of-her-real-grief-as-they-wanted-because-it-was-going-to-show-up-anyway/",
+              "digest_date": "2026-09-13"
+            }
+          ]
+        },
+        {
+          "title": "E-Barometer: VWs Anteil beim E-Auto-Umstieg mehr als halbiert",
+          "description": "Tesla f\u00fchrt jetzt das HUK-Ranking an. Auch Skoda und BMW verlieren Anteile, w\u00e4hrend Opel zulegt. (Elektroauto, Tesla)",
+          "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub\u2026 [+519 chars]",
+          "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fe-barometer-vws-anteil-beim-e-auto-umstieg-mehr-als-halbiert-2611-215777.html&referer=https%3A%2F%2Ft.co%2Fc4d158c8bc",
+          "source_name": "Golem.de",
+          "source_type": "newsapi",
+          "published_at": "2026-11-28T10:55:01Z",
+          "author": "Nils Matthiesen",
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "0233cc90700d",
+          "summary": "Tesla f\u00fchrt jetzt das HUK-Ranking an. Auch Skoda und BMW verlieren Anteile, w\u00e4hrend Opel zulegt. (Elektroauto, Tesla)",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Verbraucherpreise: Festplatten kosten 40,8 Prozent mehr als vor einem Jahr",
+          "description": "PC-Hardware ist teuer geworden, das sp\u00fcren viele. Nun zeigen amtliche Zahlen, wie heftig der Anstieg tats\u00e4chlich ausf\u00e4llt. (Statistisches Bundesamt, Speichermedien)",
+          "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub\u2026 [+519 chars]",
+          "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fverbraucherpreise-festplatten-kosten-40-8-prozent-mehr-als-vor-einem-jahr-2611-215776.html&referer=https%3A%2F%2Ft.co%2Fd32f1b8ca2",
+          "source_name": "Golem.de",
+          "source_type": "newsapi",
+          "published_at": "2026-11-28T10:06:02Z",
+          "author": null,
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "1ac3b9f250b9",
+          "summary": "PC-Hardware ist teuer geworden, das sp\u00fcren viele. Nun zeigen amtliche Zahlen, wie heftig der Anstieg tats\u00e4chlich ausf\u00e4llt. (Statistisches Bundesamt, Speichermedien)",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "BetStake App Bonus\u2011Guide: So sicherst du dir den besten Willkommensbonus in \u00d6sterreich",
+          "description": "BetStake hat sich in den letzten Jahren als eine der beliebtesten Plattformen f\u00fcr Online\u2011Casino\u2011 und Sportwetten in \u00d6sterreich etabliert. Die Seite wird von",
+          "content": "Warum BetStake? \u00dcberblick und Lizenz\r\nBetStake hat sich in den letzten Jahren als eine der beliebtesten Plattformen f\u00fcr OnlineCasino und Sportwetten in \u00d6sterreich etabliert. Die Seite wird von einer \u2026 [+5156 chars]",
+          "url": "https://blogdoandroid.com/betstake-app-bonus-guide-so-sicherst-du-dir-den-besten-willkommensbonus-in-osterreich/",
+          "source_name": "Blogdoandroid.com",
+          "source_type": "newsapi",
+          "published_at": "2026-11-28T08:46:01Z",
+          "author": "edward",
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "08230720fec1",
+          "summary": "BetStake hat sich in den letzten Jahren als eine der beliebtesten Plattformen f\u00fcr Online\u2011Casino\u2011 und Sportwetten in \u00d6sterreich etabliert. Die Seite wird von",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "BetStake Bonus \u2013 komplette \u00dcbersicht & Praxis\u2011Guide f\u00fcr \u00f6sterreichische Spieler",
+          "description": "BetStake Bonus \u2013 Dein praktischer Leitfaden f\u00fcr das Willkommenspaket\r\n\n\n\nWas ist der BetStake Bonus?\r\n\n\r\n\nDer BetStake Bonus ist das Einstiegsangebot, das neue Spieler in \u00d6sterreich erhalten, wenn sie ihr erstes Konto bei BetStake er\u00f6ffnen. Er kombiniert eine\u2026",
+          "content": "Was ist der BetStake Bonus?\r\nDer BetStake Bonus ist das Einstiegsangebot, das neue Spieler in \u00d6sterreich erhalten, wenn sie ihr erstes Konto bei BetStake er\u00f6ffnen. Er kombiniert einen Einzahlungsbonu\u2026 [+5207 chars]",
+          "url": "https://www.sinhalanet.net/betstake-bonus-komplette-ubersicht-praxis-guide-fur-osterreichische-spieler",
+          "source_name": "Sinhalanet.net",
+          "source_type": "newsapi",
+          "published_at": "2026-11-28T07:34:48Z",
+          "author": "Sugath Samarasinghe",
+          "image_url": "https://www.sinhalanet.net/wp-content/uploads/2015/07/logo.jpg",
+          "is_local_nj": false,
+          "article_id": "1af16217f8e4",
+          "summary": "BetStake Bonus \u2013 Dein praktischer Leitfaden f\u00fcr das Willkommenspaket\r\n\n\n\nWas ist der BetStake Bonus?\r\n\n\r\n\nDer BetStake Bonus ist das Einstiegsangebot, das neue Spieler in \u00d6sterreich erhalten, wenn sie",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Are You at Risk of a Genetic Disease? Guidelines for Testing Should Be Updated, Experts Say",
+          "description": "Experts say genetic testing guidelines need updating to reflect advances in testing, changing healthcare practices, and new options for patients at risk of inherited neurological diseases.\nThe post Are You at Risk of a Genetic Disease? Guidelines for Testing \u2026",
+          "content": "By Kelly Malcom\r\nWould you want to know if you had a gene change for a fatal hereditary neurological condition that causes motor, cognitive and psychiatric symptoms in your mid 30s/early 40s or if yo\u2026 [+7191 chars]",
+          "url": "https://goodmenproject.com/featured-content/are-you-at-risk-of-a-genetic-disease-guidelines-for-testing-should-be-updated-experts-say/",
+          "source_name": "The Good Men Project",
+          "source_type": "newsapi",
+          "published_at": "2026-11-28T06:30:09Z",
+          "author": "University of Michigan Health",
+          "image_url": "https://goodmenproject.com/wp-content/uploads/2026/11/iStock-1320665103.jpg",
+          "is_local_nj": false,
+          "article_id": "45d55e272a46",
+          "summary": "Experts say genetic testing guidelines need updating to reflect advances in testing, changing healthcare practices, and new options for patients at risk of inherited neurological diseases.\nThe post Ar",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "World of Warcraft: F\u00fcr mich ist Forever das bessere Classic!",
+          "description": "Seit mehr als 20 Jahren kehrt unser Autor nach Azeroth zur\u00fcck. Nach vielen Stunden mit WoW Forever glaubt er, sein WoW f\u00fcr die Rente gefunden zu haben. Ein Erfahrungsbericht von Benedikt Plass-Fle\u00dfenk\u00e4mper (World of Warcraft, MMORPG)",
+          "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub\u2026 [+519 chars]",
+          "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fworld-of-warcraft-fuer-mich-ist-forever-das-bessere-classic-2611-215323.html&referer=https%3A%2F%2Ft.co%2Faa1159db39",
+          "source_name": "Golem.de",
+          "source_type": "newsapi",
+          "published_at": "2026-11-28T06:30:02Z",
+          "author": "Benedikt Plass-Fle\u00dfenk\u00e4mper",
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "85f6fd4d8477",
+          "summary": "Seit mehr als 20 Jahren kehrt unser Autor nach Azeroth zur\u00fcck. Nach vielen Stunden mit WoW Forever glaubt er, sein WoW f\u00fcr die Rente gefunden zu haben. Ein Erfahrungsbericht von Benedikt Plass-Fle\u00dfenk",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Ein Spaziergang mit Markus Frohnmaier",
+          "description": "Pr\u00e4sentiert von YouTube.",
+          "content": "Ein Ende der Ukraine-Hilfen, Verst\u00e4ndnis f\u00fcr russische Einflusssph\u00e4ren und enge Dr\u00e4hte zur amerikanischen MAGA-Bewegung: Die au\u00dfenpolitischen Visionen der AfD brechen radikal mit dem bisherigen Kurs \u2026 [+2006 chars]",
+          "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/ein-spaziergang-mit-markus-frohnmaier/",
+          "source_name": "POLITICO.eu",
+          "source_type": "newsapi",
+          "published_at": "2026-11-28T04:00:00Z",
+          "author": "Gordon Repinski",
+          "image_url": "https://www.politico.eu/cdn-cgi/image/width=1200,height=675,fit=crop,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/05/21/Berlin-Playbook-Thumbnail-1.jpg",
+          "is_local_nj": false,
+          "article_id": "0d52a93f5878",
+          "summary": "Pr\u00e4sentiert von YouTube.",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "AI Just Got 7X Faster And Nobody Is Talking About It",
+          "description": "OpenAI\u2019s head of research just revealed AI pre-training got about 7X faster. The curve everyone expected to flatten out bent the wrong way, and we got 4\u20135 years of progress in one year. Brian Wang of NextBigFuture and Randy Kirk break down what it means for 2\u2026",
+          "content": "OpenAI\u2019s head of research just revealed AI pre-training got about 7X faster. The curve everyone expected to flatten out bent the wrong way, and we got 45 years of progress in one year. Brian Wang of \u2026 [+3317 chars]",
+          "url": "https://www.nextbigfuture.com/2026/11/ai-just-got-7x-faster-and-nobody-is-talking-about-it.html",
+          "source_name": "Next Big Future",
+          "source_type": "newsapi",
+          "published_at": "2026-11-28T01:24:18Z",
+          "author": "Brian Wang",
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "0602651065c4",
+          "summary": "OpenAI\u2019s head of research just revealed AI pre-training got about 7X faster. The curve everyone expected to flatten out bent the wrong way, and we got 4\u20135 years of progress in one year. Brian Wang of ",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Stricken grandmother endures Thanksgiving without grandson, 2, after family dog 'busted' out of its cage and mauled him to death",
+          "description": "Al Page, two, died on October 14, 2025, after a family dog 'busted' out of its cage and mauled him, his heartbroken grandmother, Jessica Page, said.",
+          "content": "A heartbroken grandmother spent her second\u00a0Thanksgiving without her grandson after he was mauled to death by their family dog in Oregon.\u00a0\r\nJessica Page lost her two-year-old grandson, Al Page, after \u2026 [+3645 chars]",
+          "url": "https://www.dailymail.com/news/article-16327103/the-dalles-oregon-deadly-dog-attack-grandson-grandma.html",
+          "source_name": "Dailymail.com",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T19:00:21Z",
+          "author": "Emma Richter",
+          "image_url": "https://i.dailymail.com/1s/2026/11/27/18/112771041-0-image-m-14_1795805358686.jpg",
+          "is_local_nj": false,
+          "article_id": "c9e1e60c6e9b",
+          "summary": "Al Page, two, died on October 14, 2025, after a family dog 'busted' out of its cage and mauled him, his heartbroken grandmother, Jessica Page, said.",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Was in OSM in Deutschland noch fehlt: ein Abgleich mit amtlichen Daten, Kreis f\u00fcr Kreis",
+          "description": "Ich baue gerade WohnData, einen Wohnlagen-Check f\u00fcr Adressen in Deutschland, und fast alles darin kommt aus OSM: Superm\u00e4rkte, \u00c4rzte, Schulen, Kitas, Haltestellen, Gr\u00fcnfl\u00e4chen, Fu\u00dfwege und Hausnummern. Um zu wissen, wie weit ich mich darauf verlassen kann, hab\u2026",
+          "content": "Ich baue gerade WohnData, einen Wohnlagen-Check f\u00fcr Adressen in Deutschland, und fast alles darin kommt aus OSM: Superm\u00e4rkte, \u00c4rzte, Schulen, Kitas, Haltestellen, Gr\u00fcnfl\u00e4chen, Fu\u00dfwege und Hausnummern\u2026 [+15760 chars]",
+          "url": "https://www.openstreetmap.org/user/Adrian%20Joswowitz-Niemierski/diary/409731",
+          "source_name": "Openstreetmap.org",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T15:49:20Z",
+          "author": "Adrian Joswowitz-Niemierski",
+          "image_url": "https://raw.githubusercontent.com/adrian-jn/osm-abgleich-deutschland/main/karten/adressluecken_kreise.png",
+          "is_local_nj": false,
+          "article_id": "6955aeb52795",
+          "summary": "Ich baue gerade WohnData, einen Wohnlagen-Check f\u00fcr Adressen in Deutschland, und fast alles darin kommt aus OSM: Superm\u00e4rkte, \u00c4rzte, Schulen, Kitas, Haltestellen, Gr\u00fcnfl\u00e4chen, Fu\u00dfwege und Hausnummern.",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Klimakrise: 55 Ideen, den CO2-Preis zu etablieren - eine funktioniert besonders gut",
+          "description": "Ein Crowd-Science-Projekt hat Ma\u00dfnahmen untersucht, die die Unterst\u00fctzung f\u00fcr eine CO2-Bepreisung verbessern sollen. Eine erweist sich als besonders wirksam. (Klimakrise, Energiewende)",
+          "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub\u2026 [+519 chars]",
+          "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fklimakrise-55-ideen-den-co2-preis-zu-etablieren-eine-funktioniert-besonders-gut-2611-215741.html&referer=https%3A%2F%2Ft.co%2Fdeef8a8b60",
+          "source_name": "Golem.de",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T13:57:02Z",
+          "author": "Mario Petzold",
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "b72967f276d4",
+          "summary": "Ein Crowd-Science-Projekt hat Ma\u00dfnahmen untersucht, die die Unterst\u00fctzung f\u00fcr eine CO2-Bepreisung verbessern sollen. Eine erweist sich als besonders wirksam. (Klimakrise, Energiewende)",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Anzeige: Bestseller Nr. 1: mobile Wallbox mit App am Black Friday unter 160 Euro bei Amazon",
+          "description": "Die mobile Wallbox von d\u00e9 l\u00e4dt E-Autos mit bis zu 11 kW, l\u00e4sst sich per App steuern und ist als Bestseller zum Black Friday reduziert. (Elektromobilit\u00e4t, Elektroauto)",
+          "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub\u2026 [+519 chars]",
+          "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fanzeige-bestseller-nr-1-mobile-wallbox-mit-app-am-black-friday-unter-160-euro-bei-amazon-2611-215750.html&referer=https%3A%2F%2Ft.co%2F76e94da2ed",
+          "source_name": "Golem.de",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T13:44:01Z",
+          "author": null,
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "f4b0be79e47e",
+          "summary": "Die mobile Wallbox von d\u00e9 l\u00e4dt E-Autos mit bis zu 11 kW, l\u00e4sst sich per App steuern und ist als Bestseller zum Black Friday reduziert. (Elektromobilit\u00e4t, Elektroauto)",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": [
+            {
+              "title": "Anzeige: Schweizer Taschenmesser mit Zange bei Amazon g\u00fcnstiger als im 90-Tage-Schnitt",
+              "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fanzeige-schweizer-taschenmesser-mit-zange-bei-amazon-guenstiger-als-im-90-tage-schnitt-2611-215495.html&referer=https%3A%2F%2Ft.co%2F8b39799cbe",
+              "digest_date": "2026-11-22"
+            },
+            {
+              "title": "Anzeige: Fire TV Cube auf Amazon zum Jahrestiefstpreis mit 111 Euro Rabatt",
+              "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fanzeige-fire-tv-cube-auf-amazon-zum-jahrestiefstpreis-mit-111-euro-rabatt-2611-215475.html&referer=https%3A%2F%2Ft.co%2F0968d72d31",
+              "digest_date": "2026-11-22"
+            }
+          ]
+        },
+        {
+          "title": "Big Black Friday day deals: New Sony Amazon Resale deals, new Apple Gift Card deal and B&H massive Deal Zone savings on storage",
+          "description": "Black Friday deals: Amazon.com | BHphoto | Adorama | DJI Store | DxO | Field Made | PGYTECH | Sirui | Skylum Luminar | Topaz Labs | Ugreen | Ulanzi | Venus Optics (Laowa) | WANDRD Hot deal: free $15 Amazon credit with Apple Gift Cards Apple Gift Card (email d\u2026",
+          "content": "Hot deal: free $15 Amazon credit with Apple Gift Cards\r\nBig storage and light gear savings running today only at BHphoto Dealzone (Click here)\r\nHottest camera and lens deals:\r\nNew US deals added toda\u2026 [+15626 chars]",
+          "url": "https://www.sonyalpharumors.com/big-black-friday-day-deals-new-sony-amazon-resale-deals-new-apple-gift-card-deal-and-bh-massive-deal-zone-savings-on-storage/",
+          "source_name": "Sonyalpharumors.com",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T13:36:30Z",
+          "author": "AndreaMobile",
+          "image_url": "https://www.sonyalpharumors.com/wp-content/uploads/2026/11/sonyalpharumors_US_cameras-lenses-2026-11-27.png",
+          "is_local_nj": false,
+          "article_id": "563164b9e7b5",
+          "summary": "Black Friday deals: Amazon.com | BHphoto | Adorama | DJI Store | DxO | Field Made | PGYTECH | Sirui | Skylum Luminar | Topaz Labs | Ugreen | Ulanzi | Venus Optics (Laowa) | WANDRD Hot deal: free $15 A",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "\u00dcberraschender M\u00fcsliverkauf",
+          "description": null,
+          "content": "Da wir noch Platz im entsprechenden Regal haben, hatte ich im Laufe der Woche ein (f\u00fcr uns) neues M\u00fcsli unserer Eigenmarke bestellt. \"Platz im Regal\" ist nicht \"schon einen festen Standort im Regal g\u2026 [+1289 chars]",
+          "url": "https://www.shopblogger.de/blog/archives/31661-UEberraschender-Muesliverkauf.html",
+          "source_name": "Shopblogger.de",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T12:49:00Z",
+          "author": "Bj\u00f6rn Harste",
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "9e9201c43659",
+          "summary": "",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "NFS2Root: 12 Jahre alter Kernel-Bug gew\u00e4hrt Root-Zugriff unter Linux",
+          "description": "Eine kritische Sicherheitsl\u00fccke gef\u00e4hrdet unz\u00e4hlige Linux-Systeme. Angreifer k\u00f6nnen per NFS Schadcode einschleusen und gleich als Root ausf\u00fchren. (Sicherheitsl\u00fccke, Ubuntu)",
+          "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub\u2026 [+519 chars]",
+          "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fnfs2root-12-jahre-alter-kernel-bug-gewaehrt-root-zugriff-unter-linux-2611-215735.html&referer=https%3A%2F%2Ft.co%2Fcf78bf1c5e",
+          "source_name": "Golem.de",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T12:05:01Z",
+          "author": null,
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "eb4b7c4e389a",
+          "summary": "Eine kritische Sicherheitsl\u00fccke gef\u00e4hrdet unz\u00e4hlige Linux-Systeme. Angreifer k\u00f6nnen per NFS Schadcode einschleusen und gleich als Root ausf\u00fchren. (Sicherheitsl\u00fccke, Ubuntu)",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "FDA duy\u1ec7t cho Neuralink ch\u1ea1y th\u1eed nghi\u1ec7m then ch\u1ed1t \u0111\u1ea7u ti\u00ean \u1edf M\u1ef9 tr\u00ean ng\u01b0\u1eddi b\u1ec7nh ALS",
+          "description": "Neuralink v\u1eeba c\u00f4ng b\u1ed1 \u0111\u00e3 nh\u1eadn \u0111\u01b0\u1ee3c ch\u1ea5p thu\u1eadn c\u1ee7a C\u1ee5c Qu\u1ea3n l\u00fd Th\u1ef1c ph\u1ea9m v\u00e0 D\u01b0\u1ee3c ph\u1ea9m Hoa K\u1ef3 (FDA) \u0111\u1ec3 kh\u1edfi \u0111\u1ed9ng LINK Pivotal Study, th\u1eed nghi\u1ec7m m\u00e0 c\u00f4ng ty m\u00f4 t\u1ea3 l\u00e0 th\u1eed nghi\u1ec7m then ch\u1ed1t (pivotal trial) \u0111\u1ea7u ti\u00ean t\u1ea1i M\u1ef9 cho m\u1ed9t thi\u1ebft b\u1ecb giao di\u1ec7n n\u00e3o -\u2026",
+          "content": "Neuralink va c\u00f4ng b \u00e3 nhn c chp thun ca Cc Qun l\u00fd Thc phm v\u00e0 Dc phm Hoa K (FDA) khi ng LINK Pivotal Study, th nghim m\u00e0 c\u00f4ng ty m\u00f4 t l\u00e0 th nghim then cht (pivotal trial) u ti\u00ean ti M cho mt thit b giao\u2026 [+3032 chars]",
+          "url": "https://tinhte.vn/thread/fda-duyet-cho-neuralink-chay-thu-nghiem-then-chot-dau-tien-o-my-tren-nguoi-benh-als.4196376/",
+          "source_name": "Tinhte.vn",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T11:58:49Z",
+          "author": "no-reply@tinhte.vn (sonradio), sonradio",
+          "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/11/9145096_cover-neuralink-fda.jpg",
+          "is_local_nj": false,
+          "article_id": "3fea3184158c",
+          "summary": "Neuralink v\u1eeba c\u00f4ng b\u1ed1 \u0111\u00e3 nh\u1eadn \u0111\u01b0\u1ee3c ch\u1ea5p thu\u1eadn c\u1ee7a C\u1ee5c Qu\u1ea3n l\u00fd Th\u1ef1c ph\u1ea9m v\u00e0 D\u01b0\u1ee3c ph\u1ea9m Hoa K\u1ef3 (FDA) \u0111\u1ec3 kh\u1edfi \u0111\u1ed9ng LINK Pivotal Study, th\u1eed nghi\u1ec7m m\u00e0 c\u00f4ng ty m\u00f4 t\u1ea3 l\u00e0 th\u1eed nghi\u1ec7m then ch\u1ed1t (pivotal trial) \u0111",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "\u2018Knot als ECB-president was vanaf het begin kansloos\u2019",
+          "description": "Klaas Knot was in de strijd om het ECB-presidentschap \u2018van meet af aan kansloos\u2019, zegt macro-econoom Arnoud Boot. \u2018In deze operaties is Frankrijk AZ. En het laatste wat Frankrijk wil is een ECB-president die niet per definitie in hun kamp zit. Dus hij was kan\u2026",
+          "content": "Klaas Knot was in de strijd om het ECB-presidentschap \u2018van meet af aan kansloos\u2019, zegt macro-econoom Arnoud Boot. \u2018In deze operaties is Frankrijk AZ. En het laatste wat Frankrijk wil is een ECB-presi\u2026 [+82 chars]",
+          "url": "https://omny.fm/shows/macrometbootenmujagic/knot-als-ecb-president-was-vanaf-het-begin-kansloos",
+          "source_name": "Omny.fm",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T11:52:03Z",
+          "author": "BNR Nieuwsradio",
+          "image_url": "https://omny.fm/shows/macrometbootenmujagic/knot-als-ecb-president-was-vanaf-het-begin-kansloos/image.jpg?t=1680271354&size=wideShare",
+          "is_local_nj": false,
+          "article_id": "b457486c38d3",
+          "summary": "Klaas Knot was in de strijd om het ECB-presidentschap \u2018van meet af aan kansloos\u2019, zegt macro-econoom Arnoud Boot. \u2018In deze operaties is Frankrijk AZ. En het laatste wat Frankrijk wil is een ECB-presid",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Bodeneffekt: Batteriebetriebener Seegleiter soll F\u00e4hren ersetzen",
+          "description": "Dank Bodeneffekt, gro\u00dfer Tragfl\u00e4chen und Leichtbau soll sich der Gleiter schneller und vor allem effizienter als eine F\u00e4hre auf Wasser bewegen. (Flugzeug, Akku)",
+          "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub\u2026 [+519 chars]",
+          "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fbodeneffekt-batteriebetriebener-seegleiter-soll-faehren-ersetzen-2611-215738.html&referer=https%3A%2F%2Ft.co%2Fee49905d1d",
+          "source_name": "Golem.de",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T11:35:02Z",
+          "author": null,
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "9c9ffb42b212",
+          "summary": "Dank Bodeneffekt, gro\u00dfer Tragfl\u00e4chen und Leichtbau soll sich der Gleiter schneller und vor allem effizienter als eine F\u00e4hre auf Wasser bewegen. (Flugzeug, Akku)",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "So funktionieren N1Bet-Zahlungen mit Visa und Mastercard im Casino",
+          "description": "Visa und Mastercard k\u00f6nnen Einzahlungen in einem Online-Casino unkompliziert machen, wenn die jeweilige Karte f\u00fcr Zahlungen im Internet freigeschaltet ist. Bei N1Bet h\u00e4ngt die Verf\u00fcgbarkeit der Karten jedoch unter anderem vom Land, der Kontow\u00e4hrung und dem pe\u2026",
+          "content": "Visa und Mastercard k\u00f6nnen Einzahlungen in einem Online-Casino unkompliziert machen, wenn die jeweilige Karte f\u00fcr Zahlungen im Internet freigeschaltet ist. Bei N1Bet h\u00e4ngt die Verf\u00fcgbarkeit der Karte\u2026 [+9682 chars]",
+          "url": "https://learningjquery.com/2026/11/so-funktionieren-n1bet-zahlungen-mit-visa-und-mastercard-im-casino",
+          "source_name": "Learningjquery.com",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T11:25:22Z",
+          "author": "Dan Heberden",
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "d58238f66f2a",
+          "summary": "Visa und Mastercard k\u00f6nnen Einzahlungen in einem Online-Casino unkompliziert machen, wenn die jeweilige Karte f\u00fcr Zahlungen im Internet freigeschaltet ist. Bei N1Bet h\u00e4ngt die Verf\u00fcgbarkeit der Karten",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": [
+            {
+              "title": "Willkommensbonus im Kingmaker Casino mit 40-facher Umsatzbedingung",
+              "url": "https://learningjquery.com/2026/11/willkommensbonus-im-kingmaker-casino-mit-40-facher-umsatzbedingung",
+              "digest_date": "2026-11-22"
+            }
+          ]
+        },
+        {
+          "title": "Aufwind f\u00fcr Sammelklage: Weiteres Gericht erkl\u00e4rt Vodafone-Preiserh\u00f6hungsklausel f\u00fcr unwirksam",
+          "description": "Verbrauchersch\u00fctzer feiern den Erfolg gegen Vodafone und sehen das als gutes Signal f\u00fcr die laufende Sammelklage. Betroffene k\u00f6nnen so Geld zur\u00fcckerhalten. (Vodafone, Verbraucherschutz)",
+          "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub\u2026 [+519 chars]",
+          "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Faufwind-fuer-sammelklage-weiteres-gericht-erklaert-vodafone-preiserhoehungsklausel-fuer-unwirksam-2611-215736.html&referer=https%3A%2F%2Ft.co%2Fbb5000ca83",
+          "source_name": "Golem.de",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T11:04:01Z",
+          "author": "Ingo Pakalski",
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "71b57a3ee8cb",
+          "summary": "Verbrauchersch\u00fctzer feiern den Erfolg gegen Vodafone und sehen das als gutes Signal f\u00fcr die laufende Sammelklage. Betroffene k\u00f6nnen so Geld zur\u00fcckerhalten. (Vodafone, Verbraucherschutz)",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Fujifilm instax mini Evo 2 | Schaal van Geven | Hybride camera moet analoog en digitaal combineren",
+          "description": "De instax mini Evo 2 van Fujifilm is een hybride camera met een retrodesign die de voordelen van analoog en digitaal fotograferen met elkaar probeert te combineren. Tot op zekere hoogte lukt dat, maar aan de beeldkwaliteit is bijvoorbeeld wel het \u00e9\u00e9n en ander\u2026",
+          "content": "De instax mini Evo 2 van Fujifilm is een hybride camera met een retrodesign die de voordelen van analoog en digitaal fotograferen met elkaar probeert te combineren. Tot op zekere hoogte lukt dat, maa\u2026 [+1021 chars]",
+          "url": "https://omny.fm/shows/tech-update/fujifilm-instax-mini-evo-2-schaal-van-geven-hybride-camera-moet-analoog-en-digitaal-combineren",
+          "source_name": "Omny.fm",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T11:00:00Z",
+          "author": "BNR Nieuwsradio",
+          "image_url": "https://omny.fm/shows/tech-update/fujifilm-instax-mini-evo-2-schaal-van-geven-hybride-camera-moet-analoog-en-digitaal-combineren/image.jpg?t=1670227921&size=wideShare",
+          "is_local_nj": false,
+          "article_id": "fcca46946ea5",
+          "summary": "De instax mini Evo 2 van Fujifilm is een hybride camera met een retrodesign die de voordelen van analoog en digitaal fotograferen met elkaar probeert te combineren. Tot op zekere hoogte lukt dat, maar",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": [
+            {
+              "title": "GTA 6 | Schaal van Hebben | Maakt Grand Theft Auto VI de verwachtingen waar?",
+              "url": "https://omny.fm/shows/tech-update/gta-6-schaal-van-hebben-maakt-grand-theft-auto-vi-de-verwachtingen-waar",
+              "digest_date": "2026-11-22"
+            }
+          ]
+        },
+        {
+          "title": "Black Friday Just Dropped \u2013 The Best Deals Here",
+          "description": "Black Friday has now unleashed all the offers. Below you can see the best ones for your country: BLACK FRIDAY DEAL PAGES  USA: Amazon US /\u00a0BHphoto / Adorama /\u00a0BestBuy /\u00a0Nuzira  CAN: Amazon CA / Camera Canada  JP: Amazon JP  GER: Amazon DE / Ca\u2026",
+          "content": "Black Friday has now unleashed all the offers. Below you can see the best ones for your country:Hot deal: free $15 Amazon credit with Apple Gift Cards\r\nHottest camera and lens deals:\r\nNew US deals ad\u2026 [+17740 chars]",
+          "url": "https://www.fujirumors.com/black-friday-just-dropped-the-best-deals-here/",
+          "source_name": "Fujirumors.com",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T10:43:26Z",
+          "author": "Patrick",
+          "image_url": "https://www.fujirumors.com/wp-content/uploads/2026/11/Black-Friday-Deals.jpg",
+          "is_local_nj": false,
+          "article_id": "74c02b0692a6",
+          "summary": "Black Friday has now unleashed all the offers. Below you can see the best ones for your country: BLACK FRIDAY DEAL PAGES  USA: Amazon US /\u00a0BHphoto / Adorama /\u00a0BestBuy /\u00a0Nuzira  CAN: Amazon CA / Camera",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "\"KLICK!\" \u2013 Meine eigene Android-App",
+          "description": null,
+          "content": "Nachdem ich in der Vergangenheit schon mal probeweise zwei kleine Windows-Programme mit KI-Hilfe erstellen lassen habe (Stichwort Vibe-Coding), kam mir vorgestern die Idee, mir mal eine eigene Androi\u2026 [+4060 chars]",
+          "url": "https://www.shopblogger.de/blog/archives/31658-KLICK!-Meine-eigene-Android-App.html",
+          "source_name": "Shopblogger.de",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T09:44:00Z",
+          "author": "Bj\u00f6rn Harste",
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "0dac7cabfc92",
+          "summary": "",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Spielerschutz und Nutzungsbedingungen: Dein Start bei Foucault Test Analysis",
+          "description": "Wer ein Online-Casino pr\u00fcft, sollte nicht mit einem Bonus beginnen, sondern mit den Regeln f\u00fcr Spielerschutz, Konto und Auszahlungen. Foucault Test Analysis dient hier als Ausgangspunkt f\u00fcr eine sorgf\u00e4ltige Orientierung: Entscheidend ist, ob Angebote nachvoll\u2026",
+          "content": "Wer ein Online-Casino pr\u00fcft, sollte nicht mit einem Bonus beginnen, sondern mit den Regeln f\u00fcr Spielerschutz, Konto und Auszahlungen. Foucault Test Analysis dient hier als Ausgangspunkt f\u00fcr eine sorg\u2026 [+10509 chars]",
+          "url": "https://www.sinhalanet.net/spielerschutz-und-nutzungsbedingungen-dein-start-bei-foucault-test-analysis",
+          "source_name": "Sinhalanet.net",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T09:18:42Z",
+          "author": "Sugath Samarasinghe",
+          "image_url": "https://www.sinhalanet.net/wp-content/uploads/2015/07/logo.jpg",
+          "is_local_nj": false,
+          "article_id": "cb0ee14b1a9e",
+          "summary": "Wer ein Online-Casino pr\u00fcft, sollte nicht mit einem Bonus beginnen, sondern mit den Regeln f\u00fcr Spielerschutz, Konto und Auszahlungen. Foucault Test Analysis dient hier als Ausgangspunkt f\u00fcr eine sorgf",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Red Wings Still Playing Hardball With Rochette",
+          "description": "Erstwhile Grand Rapids Griffins forward Theo Rochette is back in Switzerland, but as far as the Detroit Red Wings are [\u2026]",
+          "content": "Erstwhile Grand Rapids Griffins forward Theo Rochette is back in Switzerland, but as far as the Detroit Red Wings are concerned, he still belongs to them.\r\nThe Canadian-born Swiss international signe\u2026 [+2022 chars]",
+          "url": "https://detroithockeynow.com/red-wings-still-playing-hardball-with-rochette/",
+          "source_name": "Detroithockeynow.com",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T09:00:00Z",
+          "author": "Bob Duff",
+          "image_url": "https://s.yimg.com/lo/mysterio/api/e84265c798e9ef332177655328b40f7bb3c8ad39b84db0648113b3fd10215304/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_hockey_now_articles_644%2Fbe4370d6586f4442c5abee26ea98f55c.jpg",
+          "is_local_nj": false,
+          "article_id": "74191477f6f8",
+          "summary": "Erstwhile Grand Rapids Griffins forward Theo Rochette is back in Switzerland, but as far as the Detroit Red Wings are [\u2026]",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Neuralink Receives FDA Approval For 'Pivotal' Brain Implant Trial In ALS Patients",
+          "description": "Neuralink receives FDA approval for 'pivotal' brain implant trial in ALS patients\nThe study will evaluate the efficacity and safety of the company\u2019s LINK device.\nElon Musk's Neuralink has received FDA permission to launch the first \"pivotal\" trial for its imp\u2026",
+          "content": "Neuralink receives FDA approval for 'pivotal' brain implant trial in ALS patientsThe study will evaluate the efficacity and safety of the companys LINK device.Elon Musk's Neuralink has received FDA p\u2026 [+150 chars]",
+          "url": "https://biztoc.com/x/8477c925bd42c081",
+          "source_name": "Biztoc.com",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T08:50:16Z",
+          "author": null,
+          "image_url": "https://cdn.biztoc.com/8477c925bd42c081_s.webp",
+          "is_local_nj": false,
+          "article_id": "8088bd3d05aa",
+          "summary": "Neuralink receives FDA approval for 'pivotal' brain implant trial in ALS patients\nThe study will evaluate the efficacity and safety of the company\u2019s LINK device.\nElon Musk's Neuralink has received FDA",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Angedachte Beute: Kalter Kaffee im Becher",
+          "description": null,
+          "content": "Ein Mann betrat den Laden und steuerte direkt auf die Becher mit kaltem Kaffee im K\u00fchlregal zu. Dort nahm er sich einige der XXL-Becher unserer Eigenmarke und ein paar Meter weiter noch ein paar fert\u2026 [+2488 chars]",
+          "url": "https://www.shopblogger.de/blog/archives/31412-Angedachte-Beute-Kalter-Kaffee-im-Becher.html",
+          "source_name": "Shopblogger.de",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T08:06:00Z",
+          "author": "Bj\u00f6rn Harste",
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "9adaca2cd5df",
+          "summary": "",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Nvidia stopt met leveren AI-chips aan Zuidoost-Azi\u00eb",
+          "description": "Nvidia stopt met het leveren van AI-chips aan een viertal landen in Zuidoost-Azi\u00eb. Het gaat om Maleisi\u00eb, Singapore, Thailand en Indosi\u00eb, melden ingewijden aan de Financiel Times. De landen gelden als populaire bestemmingen voor Chinese AI-bedrijven om rekenkr\u2026",
+          "content": "Nvidia stopt met het leveren van AI-chips aan een viertal landen in Zuidoost-Azi\u00eb. Het gaat om Maleisi\u00eb, Singapore, Thailand en Indosi\u00eb, melden ingewijden aan de Financiel Times. De landen gelden als\u2026 [+1730 chars]",
+          "url": "https://omny.fm/shows/tech-update/nvidia-stopt-met-leveren-ai-chips-aan-zuidoost-azi",
+          "source_name": "Omny.fm",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T07:02:04Z",
+          "author": "BNR Nieuwsradio",
+          "image_url": "https://omny.fm/shows/tech-update/nvidia-stopt-met-leveren-ai-chips-aan-zuidoost-azi/image.jpg?t=1670227921&size=wideShare",
+          "is_local_nj": false,
+          "article_id": "ae2893ca4445",
+          "summary": "Nvidia stopt met het leveren van AI-chips aan een viertal landen in Zuidoost-Azi\u00eb. Het gaat om Maleisi\u00eb, Singapore, Thailand en Indosi\u00eb, melden ingewijden aan de Financiel Times. De landen gelden als ",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Neuralink receives FDA approval for brain implant trial in paralyzed patients",
+          "description": "Neuralink, founded by Elon Musk, received FDA approval on Nov. 25 to begin its first pivotal clinical trial, called LINK, evaluating an implantable brain chip in people with severe paralysis, including adults with ALS. The study will assess the safety and eff\u2026",
+          "content": "<ul><li>Neuralink, founded by Elon Musk, received FDA approval on Nov. 25 to begin its first pivotal clinical trial, called LINK, evaluating an implantable brain chip in people with severe paralysis,\u2026 [+6476 chars]",
+          "url": "https://www.naturalnews.com/2026-11-27-neuralink-receives-fda-approval-brain-implant-paralyzed-patients.html",
+          "source_name": "Naturalnews.com",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T06:00:00Z",
+          "author": "Belle Carter",
+          "image_url": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/neuralink-imagined-speech-decoding-brain-computer-interface-4240-original.jpg",
+          "is_local_nj": false,
+          "article_id": "01978c6f506b",
+          "summary": "Neuralink, founded by Elon Musk, received FDA approval on Nov. 25 to begin its first pivotal clinical trial, called LINK, evaluating an implantable brain chip in people with severe paralysis, includin",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Elon Musk'a Jesus-level brain chip technology earns new approval; says can be tested on patients with ...",
+          "description": "Neuralink has secured FDA approval for its pivotal clinical study of brain implant technology in ALS patients. This research aims to evaluate the implant's safety and effectiveness in enabling users to control digital devices through thought. The study will f\u2026",
+          "content": "Elon Musk\u2019s brain-computer interface company Neuralink has received approval from the US Food and Drug Administration (FDA) to launch a pivotal clinical study of its brain implant technology in peopl\u2026 [+3179 chars]",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/elon-muska-jesus-level-brain-chip-technology-earns-new-approval-says-can-be-tested-on-patients-with-/articleshow/136210286.cms",
+          "source_name": "The Times of India",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T05:35:35Z",
+          "author": "TOI Tech Desk",
+          "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136210686/136210686.jpg",
+          "is_local_nj": false,
+          "article_id": "130c8eeaef00",
+          "summary": "Neuralink has secured FDA approval for its pivotal clinical study of brain implant technology in ALS patients. This research aims to evaluate the implant's safety and effectiveness in enabling users t",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": [
+            {
+              "title": "Two Stroke Patients Laughed Hard but Felt No Joy, a Clue That the Brain Can Split Laughter From Mirth",
+              "url": "https://www.medicaldaily.com/stroke-rtms-laughter-without-joy-479643",
+              "digest_date": "2026-10-11"
+            }
+          ]
+        },
+        {
+          "title": "Wie der Rentenstreit die Koalition spaltet",
+          "description": "Pr\u00e4sentiert von YouTube.",
+          "content": "Die Rentenreform steht auf der Kippe. Ein Kompromissvorschlag der Union zur abschlagsfreien Rente nach 45 Beitragsjahren lehnt die SPD ab, in der Union w\u00e4chst der Frust. Rasmus Buchsteiner ordnet den\u2026 [+1905 chars]",
+          "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/wie-der-rentenstreit-die-koalition-spaltet/",
+          "source_name": "POLITICO.eu",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T04:30:00Z",
+          "author": "Rixa F\u00fcrsen",
+          "image_url": "https://www.politico.eu/cdn-cgi/image/width=1200,height=675,fit=crop,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/01/04/Berlin-Playbook-podcast-Rixa-Frsen-43-High-Quality.jpg",
+          "is_local_nj": false,
+          "article_id": "738e1631d5fd",
+          "summary": "Pr\u00e4sentiert von YouTube.",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Winnipeg soldiers honoured for daring parachute jump to aid CFB Wainwright rescue",
+          "description": "Sixteen members of  Winnipeg-based 435 Transport and Rescue Squadron were recognized Thursday at the Manitoba Legislature with one of the province's newest awards, the Circle of Honour. The recognition hails the bravery, resilience and dedication of first res\u2026",
+          "content": "Sgt. Donovan Ball was falling backwards through the darkness, nowhere near where he was supposed to be.\r\nHe had just parachuted out of a plane to help the victims of last month's deadly fire at Canad\u2026 [+5172 chars]",
+          "url": "https://www.cbc.ca/news/canada/manitoba/winnipeg-soldiers-17-wing-cfb-wainwright-firefighters-presumptive-coverage-9.7438233",
+          "source_name": "CBC News",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T03:00:23Z",
+          "author": "Ian Froese",
+          "image_url": "https://i.cbc.ca/ais/809a4bc4-6c9f-46ce-b1ee-39ac5e0167a1,1795747126333/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C635%2C5712%2C3213%29%3B",
+          "is_local_nj": false,
+          "article_id": "eb7e5224a937",
+          "summary": "Sixteen members of  Winnipeg-based 435 Transport and Rescue Squadron were recognized Thursday at the Manitoba Legislature with one of the province's newest awards, the Circle of Honour. The recognitio",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "8\u70b91\u6c2a\u4e28\u7f8e\u56e2\u3001\u6dd8\u5b9d\u95ea\u8d2d\u5168\u9762\u53d6\u6d88\u8d85\u65f6\u6263\u6b3e\uff1b\u738b\u5174\u5174\uff1a5\u523010\u5e74\u5185\u4e2d\u56fd\u673a\u5668\u4eba\u4ea7\u91cf\u6709\u671b\u8d85\u8fc7\u6c7d\u8f66\uff1b\u4e09\u53ea\u677e\u9f20\u5c3112\u4eba\u95f4\u6bdb\u576f\u5bbf\u820d\u81f4\u6b49",
+          "description": "\u4eca\u65e5\u70ed\u70b9\u5bfc\u89c8\n \u81ea11\u670826\u65e524\u65f6\u8d77\uff0c\u56fd\u5185\u6c7d\u3001\u67f4\u6cb9\u4ef7\u683c\u6bcf\u5428\u5206\u522b\u4e0b\u8c03440\u5143\u3001425\u5143\n \u9a6c\u65af\u514b\uff1a\u6bcf\u540d\u7f8e\u56fd\u513f\u7ae5\u5c06\u83b7\u8d60\u4e24\u80a1SpaceX\u80a1\u7968\uff0c\u7531\u5176\u4e2a\u4eba\u53ca\u516c\u53f8\u5404\u63d0\u4f9b\u4e00\u80a1\n \u738b\u8679\u518d\u83b7\u91cd\u78c5\u56fd\u9645\u5927\u5956\n \u9b4f\u5efa\u519b\u79f0\u8f66\u4f01\u7ade\u4e89\u6fc0\u70c8\uff0c\u8463\u660e\u73e0\uff1a\u5bb6\u91cc\u51b2\u8fdb\u8001\u9f20\u628a\u5b83\u6253\u6389\u5c31\u597d\uff0c\u6c7d\u8f66\u7edd\u4e0d\u80fd\u662f\u5feb\u6d88\u54c1\n \u5fb7\u4f51\u6bcd\u516c\u53f8\u51b2\u523a\u201c\u6e7f\u5395\u7eb8\u7b2c\u4e00\u80a1\u201d\n TOP3\u5927\u65b0\u95fb\n \u7f8e\u56e2\u6dd8\u5b9d\u7b4918\u5bb6\u5e73\u53f0\u4f01\u4e1a\u5b8c\u6210\u7b97\u6cd5\u534f\u5546\uff0c\u6d89\u53d6\u6d88\u8d85\u65f6\u6263\u6b3e\u3001\u62bd\u6210\u4e0b\u8c03\n 11\u670826\u65e5\uff0c\u5168\u56fd\u603b\u5de5\u4f1a\u53d1\u5e03\u4f1a\u901a\u62a5\uff0c\u622a\u81f311\u670810\u65e5\uff0c\u7f51\u7edc\u8d27\u8fd0\u3001\u7f51\u7ea6\u8f66\u3001\u7f51\u7ea6\u914d\u9001\u3001\u5feb\u90124\u4e2a\u884c\u4e1a18\u5bb6\u91cd\u70b9\u5e73\u53f0\u5b8c\u6210\u52b3\u52a8\u89c4\u5219\u548c\u7b97\u6cd5\u534f\u5546\u5e76\u2026",
+          "content": "...",
+          "url": "https://36kr.com/p/4087256294160773?f=rss",
+          "source_name": "36kr.com",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T00:15:00Z",
+          "author": null,
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "03d793c8150c",
+          "summary": "\u4eca\u65e5\u70ed\u70b9\u5bfc\u89c8\n \u81ea11\u670826\u65e524\u65f6\u8d77\uff0c\u56fd\u5185\u6c7d\u3001\u67f4\u6cb9\u4ef7\u683c\u6bcf\u5428\u5206\u522b\u4e0b\u8c03440\u5143\u3001425\u5143\n \u9a6c\u65af\u514b\uff1a\u6bcf\u540d\u7f8e\u56fd\u513f\u7ae5\u5c06\u83b7\u8d60\u4e24\u80a1SpaceX\u80a1\u7968\uff0c\u7531\u5176\u4e2a\u4eba\u53ca\u516c\u53f8\u5404\u63d0\u4f9b\u4e00\u80a1\n \u738b\u8679\u518d\u83b7\u91cd\u78c5\u56fd\u9645\u5927\u5956\n \u9b4f\u5efa\u519b\u79f0\u8f66\u4f01\u7ade\u4e89\u6fc0\u70c8\uff0c\u8463\u660e\u73e0\uff1a\u5bb6\u91cc\u51b2\u8fdb\u8001\u9f20\u628a\u5b83\u6253\u6389\u5c31\u597d\uff0c\u6c7d\u8f66\u7edd\u4e0d\u80fd\u662f\u5feb\u6d88\u54c1\n \u5fb7\u4f51\u6bcd\u516c\u53f8\u51b2\u523a\u201c\u6e7f\u5395\u7eb8\u7b2c\u4e00\u80a1\u201d\n TOP3\u5927\u65b0\u95fb\n \u7f8e\u56e2\u6dd8\u5b9d\u7b4918\u5bb6\u5e73\u53f0\u4f01\u4e1a\u5b8c\u6210\u7b97\u6cd5\u534f\u5546\uff0c\u6d89\u53d6\u6d88\u8d85\u65f6\u6263\u6b3e\u3001\u62bd\u6210\u4e0b\u8c03\n 11\u670826\u65e5\uff0c",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "The role of circadian clock dysfunction in Alzheimer disease pathogenesis",
+          "description": "Disruption of daily rhythms and circadian function has been linked to Alzheimer disease (AD). Sharma and Musiek explore this relationship, outlining the evidence for altered circadian clock function in AD and AD models and discussing the mechanisms through wh\u2026",
+          "content": "<li>Zhang, R., Lahens, N. F., Ballance, H. I., Hughes, M. E. &amp; Hogenesch, J. B. A circadian gene expression atlas in mammals: implications for biology and medicine. Proc. Natl Acad. Sci. USA111, \u2026 [+45300 chars]",
+          "url": "https://www.nature.com/articles/s41583-026-01104-7",
+          "source_name": "Nature.com",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T00:00:00Z",
+          "author": "Ashish Sharma, Erik S. Musiek",
+          "image_url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41583-026-01104-7/MediaObjects/41583_2026_1104_Fig1_HTML.png",
+          "is_local_nj": false,
+          "article_id": "79a08dcda6e1",
+          "summary": "Disruption of daily rhythms and circadian function has been linked to Alzheimer disease (AD). Sharma and Musiek explore this relationship, outlining the evidence for altered circadian clock function i",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "evaluation of putative adipose tissue browning in amyotrophic lateral sclerosis: an MRI and adipokine study",
+          "description": "Scientific Reports - evaluation of putative adipose tissue browning in amyotrophic lateral sclerosis: an MRI and adipokine study",
+          "content": "Study design\r\nThis was a retrospective cross-sectional study. We retrospectively identified consecutive patients with sporadic ALS who were first evaluated in the Department of Neurology of the Secon\u2026 [+12307 chars]",
+          "url": "https://www.nature.com/articles/s41598-026-66373-9",
+          "source_name": "Nature.com",
+          "source_type": "newsapi",
+          "published_at": "2026-11-27T00:00:00Z",
+          "author": "Mengsi Ren, Mengyao Zhao, Jiabo Xiao, Mei Tian, Huakang Liu, Hui Dong, Yaling Liu",
+          "image_url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-66373-9/MediaObjects/41598_2026_66373_Fig1_HTML.png",
+          "is_local_nj": false,
+          "article_id": "232071aed607",
+          "summary": "Scientific Reports - evaluation of putative adipose tissue browning in amyotrophic lateral sclerosis: an MRI and adipokine study",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "(g+) Alice Huang: Aus Chinas Provinz ins Zentrum des Nvidia-Skandals",
+          "description": "Die New York Times hat Alice Huangs Lebensweg in vier L\u00e4ndern recherchiert, interne Firmendokumente ausgewertet und mit mehr als einem Dutzend Insidern gesprochen. Von Paul Mozur, Keith Bradsher und Mara Hvistendahl (Nvidia, Wirtschaft)",
+          "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub\u2026 [+519 chars]",
+          "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Falice-huang-aus-chinas-provinz-ins-zentrum-des-nvidia-skandals-2611-215704.html&referer=https%3A%2F%2Ft.co%2F8dcb830163",
+          "source_name": "Golem.de",
+          "source_type": "newsapi",
+          "published_at": "2026-11-26T17:00:02Z",
+          "author": "Paul Mozur",
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "7458a4e9cf68",
+          "summary": "Die New York Times hat Alice Huangs Lebensweg in vier L\u00e4ndern recherchiert, interne Firmendokumente ausgewertet und mit mehr als einem Dutzend Insidern gesprochen. Von Paul Mozur, Keith Bradsher und M",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Anzeige: Bestseller zum neuen Bestpreis: DJI Osmo Action 4 erstmals f\u00fcr 170 Euro bei Amazon",
+          "description": "Die DJI Osmo Action 4 filmt mit 1/1,3-Zoll-Sensor in 4K bei 120 fps und ist als Bestseller jetzt so g\u00fcnstig wie noch nie. (Technik/Hardware, Ultra-HD)",
+          "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub\u2026 [+519 chars]",
+          "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fanzeige-bestseller-zum-neuen-bestpreis-dji-osmo-action-4-erstmals-fuer-170-euro-bei-amazon-2611-215707.html&referer=https%3A%2F%2Ft.co%2F23e9ab43ce",
+          "source_name": "Golem.de",
+          "source_type": "newsapi",
+          "published_at": "2026-11-26T16:45:01Z",
+          "author": "Boris Connemann",
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "50cb60f214d2",
+          "summary": "Die DJI Osmo Action 4 filmt mit 1/1,3-Zoll-Sensor in 4K bei 120 fps und ist als Bestseller jetzt so g\u00fcnstig wie noch nie. (Technik/Hardware, Ultra-HD)",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": [
+            {
+              "title": "Anzeige: Schweizer Taschenmesser mit Zange bei Amazon g\u00fcnstiger als im 90-Tage-Schnitt",
+              "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fanzeige-schweizer-taschenmesser-mit-zange-bei-amazon-guenstiger-als-im-90-tage-schnitt-2611-215495.html&referer=https%3A%2F%2Ft.co%2F8b39799cbe",
+              "digest_date": "2026-11-22"
+            },
+            {
+              "title": "Anzeige: Fire TV Cube auf Amazon zum Jahrestiefstpreis mit 111 Euro Rabatt",
+              "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fanzeige-fire-tv-cube-auf-amazon-zum-jahrestiefstpreis-mit-111-euro-rabatt-2611-215475.html&referer=https%3A%2F%2Ft.co%2F0968d72d31",
+              "digest_date": "2026-11-22"
+            }
+          ]
+        },
+        {
+          "title": "H\u00f6henwind: Windpark auf 5.100 Meter H\u00f6he er\u00f6ffnet",
+          "description": "Im Himalaya geht ein Windpark auf einem Gebirgskamm in Betrieb. Aufgrund st\u00e4rkerer Winde soll der Ertrag deutlich h\u00f6her sein als anderswo. (Windkraft, Windpark)",
+          "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub\u2026 [+519 chars]",
+          "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fhoehenwind-windpark-auf-5-100-meter-hoehe-eroeffnet-2611-215712.html&referer=https%3A%2F%2Ft.co%2Fffc30e5eea",
+          "source_name": "Golem.de",
+          "source_type": "newsapi",
+          "published_at": "2026-11-26T16:40:02Z",
+          "author": "Mario Petzold",
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "07dbaf32dff4",
+          "summary": "Im Himalaya geht ein Windpark auf einem Gebirgskamm in Betrieb. Aufgrund st\u00e4rkerer Winde soll der Ertrag deutlich h\u00f6her sein als anderswo. (Windkraft, Windpark)",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": []
+        },
+        {
+          "title": "Anzeige: Beliebter Plattenspieler mit Bluetooth von Sony und Vinyl im Amazon-Preisfall",
+          "description": "G\u00fcnstiger als im Schnitt der vergangenen Wochen gibt es einen Plattenspieler von Sony mit Bluetooth bei Amazon. Auch Schallplatten sind reduziert. (Bluetooth, USB-Plattenspieler)",
+          "content": "Visit Golem.de as usual with advertising and tracking,\r\n by consenting to the use of all cookies.\r\n Details on tracking can be found in the Privacy Center. \r\nThe script could not be loaded. For troub\u2026 [+519 chars]",
+          "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fanzeige-beliebter-plattenspieler-mit-bluetooth-von-sony-und-vinyl-im-amazon-preisfall-2611-215706.html&referer=https%3A%2F%2Ft.co%2Fe06f7d820e",
+          "source_name": "Golem.de",
+          "source_type": "newsapi",
+          "published_at": "2026-11-26T16:05:01Z",
+          "author": null,
+          "image_url": null,
+          "is_local_nj": false,
+          "article_id": "51bb1963674c",
+          "summary": "G\u00fcnstiger als im Schnitt der vergangenen Wochen gibt es einen Plattenspieler von Sony mit Bluetooth bei Amazon. Auch Schallplatten sind reduziert. (Bluetooth, USB-Plattenspieler)",
+          "importance": 3,
+          "key_entities": [],
+          "related_previous": [
+            {
+              "title": "Anzeige: Schweizer Taschenmesser mit Zange bei Amazon g\u00fcnstiger als im 90-Tage-Schnitt",
+              "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fanzeige-schweizer-taschenmesser-mit-zange-bei-amazon-guenstiger-als-im-90-tage-schnitt-2611-215495.html&referer=https%3A%2F%2Ft.co%2F8b39799cbe",
+              "digest_date": "2026-11-22"
+            }
+          ]
+        }
+      ],
+      "treatment": [],
+      "cure": [],
+      "grants": [],
+      "assistance": [],
+      "local": []
+    },
+    "category_descriptions": {
+      "research": "Scientific studies, clinical trials, lab discoveries",
+      "treatment": "FDA approvals, therapies, symptom management",
+      "cure": "Breakthrough potential, experimental approaches",
+      "grants": "Funding opportunities, research grants",
+      "assistance": "Patient support, caregiver resources, financial aid",
+      "local": "New Jersey events, support groups, charities, volunteer opportunities"
+    },
+    "article_count": 40,
+    "references": [
+      {
+        "title": "Sandra Bullock's life out of the spotlight as she gives a rare glimpse of her family after withdrawing from the limelight following partner's death, husband's sex addiction",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16317471/Sandra-Bullocks-life-limelight.html",
+        "source": "Dailymail.com",
+        "date": "2026-11-28T12:11:54Z"
+      },
+      {
+        "title": "E-Barometer: VWs Anteil beim E-Auto-Umstieg mehr als halbiert",
+        "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fe-barometer-vws-anteil-beim-e-auto-umstieg-mehr-als-halbiert-2611-215777.html&referer=https%3A%2F%2Ft.co%2Fc4d158c8bc",
+        "source": "Golem.de",
+        "date": "2026-11-28T10:55:01Z"
+      },
+      {
+        "title": "Verbraucherpreise: Festplatten kosten 40,8 Prozent mehr als vor einem Jahr",
+        "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fverbraucherpreise-festplatten-kosten-40-8-prozent-mehr-als-vor-einem-jahr-2611-215776.html&referer=https%3A%2F%2Ft.co%2Fd32f1b8ca2",
+        "source": "Golem.de",
+        "date": "2026-11-28T10:06:02Z"
+      },
+      {
+        "title": "BetStake App Bonus\u2011Guide: So sicherst du dir den besten Willkommensbonus in \u00d6sterreich",
+        "url": "https://blogdoandroid.com/betstake-app-bonus-guide-so-sicherst-du-dir-den-besten-willkommensbonus-in-osterreich/",
+        "source": "Blogdoandroid.com",
+        "date": "2026-11-28T08:46:01Z"
+      },
+      {
+        "title": "BetStake Bonus \u2013 komplette \u00dcbersicht & Praxis\u2011Guide f\u00fcr \u00f6sterreichische Spieler",
+        "url": "https://www.sinhalanet.net/betstake-bonus-komplette-ubersicht-praxis-guide-fur-osterreichische-spieler",
+        "source": "Sinhalanet.net",
+        "date": "2026-11-28T07:34:48Z"
+      },
+      {
+        "title": "Are You at Risk of a Genetic Disease? Guidelines for Testing Should Be Updated, Experts Say",
+        "url": "https://goodmenproject.com/featured-content/are-you-at-risk-of-a-genetic-disease-guidelines-for-testing-should-be-updated-experts-say/",
+        "source": "The Good Men Project",
+        "date": "2026-11-28T06:30:09Z"
+      },
+      {
+        "title": "World of Warcraft: F\u00fcr mich ist Forever das bessere Classic!",
+        "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fworld-of-warcraft-fuer-mich-ist-forever-das-bessere-classic-2611-215323.html&referer=https%3A%2F%2Ft.co%2Faa1159db39",
+        "source": "Golem.de",
+        "date": "2026-11-28T06:30:02Z"
+      },
+      {
+        "title": "Ein Spaziergang mit Markus Frohnmaier",
+        "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/ein-spaziergang-mit-markus-frohnmaier/",
+        "source": "POLITICO.eu",
+        "date": "2026-11-28T04:00:00Z"
+      },
+      {
+        "title": "AI Just Got 7X Faster And Nobody Is Talking About It",
+        "url": "https://www.nextbigfuture.com/2026/11/ai-just-got-7x-faster-and-nobody-is-talking-about-it.html",
+        "source": "Next Big Future",
+        "date": "2026-11-28T01:24:18Z"
+      },
+      {
+        "title": "Stricken grandmother endures Thanksgiving without grandson, 2, after family dog 'busted' out of its cage and mauled him to death",
+        "url": "https://www.dailymail.com/news/article-16327103/the-dalles-oregon-deadly-dog-attack-grandson-grandma.html",
+        "source": "Dailymail.com",
+        "date": "2026-11-27T19:00:21Z"
+      },
+      {
+        "title": "Was in OSM in Deutschland noch fehlt: ein Abgleich mit amtlichen Daten, Kreis f\u00fcr Kreis",
+        "url": "https://www.openstreetmap.org/user/Adrian%20Joswowitz-Niemierski/diary/409731",
+        "source": "Openstreetmap.org",
+        "date": "2026-11-27T15:49:20Z"
+      },
+      {
+        "title": "Klimakrise: 55 Ideen, den CO2-Preis zu etablieren - eine funktioniert besonders gut",
+        "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fklimakrise-55-ideen-den-co2-preis-zu-etablieren-eine-funktioniert-besonders-gut-2611-215741.html&referer=https%3A%2F%2Ft.co%2Fdeef8a8b60",
+        "source": "Golem.de",
+        "date": "2026-11-27T13:57:02Z"
+      },
+      {
+        "title": "Anzeige: Bestseller Nr. 1: mobile Wallbox mit App am Black Friday unter 160 Euro bei Amazon",
+        "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fanzeige-bestseller-nr-1-mobile-wallbox-mit-app-am-black-friday-unter-160-euro-bei-amazon-2611-215750.html&referer=https%3A%2F%2Ft.co%2F76e94da2ed",
+        "source": "Golem.de",
+        "date": "2026-11-27T13:44:01Z"
+      },
+      {
+        "title": "Big Black Friday day deals: New Sony Amazon Resale deals, new Apple Gift Card deal and B&H massive Deal Zone savings on storage",
+        "url": "https://www.sonyalpharumors.com/big-black-friday-day-deals-new-sony-amazon-resale-deals-new-apple-gift-card-deal-and-bh-massive-deal-zone-savings-on-storage/",
+        "source": "Sonyalpharumors.com",
+        "date": "2026-11-27T13:36:30Z"
+      },
+      {
+        "title": "\u00dcberraschender M\u00fcsliverkauf",
+        "url": "https://www.shopblogger.de/blog/archives/31661-UEberraschender-Muesliverkauf.html",
+        "source": "Shopblogger.de",
+        "date": "2026-11-27T12:49:00Z"
+      },
+      {
+        "title": "NFS2Root: 12 Jahre alter Kernel-Bug gew\u00e4hrt Root-Zugriff unter Linux",
+        "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fnfs2root-12-jahre-alter-kernel-bug-gewaehrt-root-zugriff-unter-linux-2611-215735.html&referer=https%3A%2F%2Ft.co%2Fcf78bf1c5e",
+        "source": "Golem.de",
+        "date": "2026-11-27T12:05:01Z"
+      },
+      {
+        "title": "FDA duy\u1ec7t cho Neuralink ch\u1ea1y th\u1eed nghi\u1ec7m then ch\u1ed1t \u0111\u1ea7u ti\u00ean \u1edf M\u1ef9 tr\u00ean ng\u01b0\u1eddi b\u1ec7nh ALS",
+        "url": "https://tinhte.vn/thread/fda-duyet-cho-neuralink-chay-thu-nghiem-then-chot-dau-tien-o-my-tren-nguoi-benh-als.4196376/",
+        "source": "Tinhte.vn",
+        "date": "2026-11-27T11:58:49Z"
+      },
+      {
+        "title": "\u2018Knot als ECB-president was vanaf het begin kansloos\u2019",
+        "url": "https://omny.fm/shows/macrometbootenmujagic/knot-als-ecb-president-was-vanaf-het-begin-kansloos",
+        "source": "Omny.fm",
+        "date": "2026-11-27T11:52:03Z"
+      },
+      {
+        "title": "Bodeneffekt: Batteriebetriebener Seegleiter soll F\u00e4hren ersetzen",
+        "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fbodeneffekt-batteriebetriebener-seegleiter-soll-faehren-ersetzen-2611-215738.html&referer=https%3A%2F%2Ft.co%2Fee49905d1d",
+        "source": "Golem.de",
+        "date": "2026-11-27T11:35:02Z"
+      },
+      {
+        "title": "So funktionieren N1Bet-Zahlungen mit Visa und Mastercard im Casino",
+        "url": "https://learningjquery.com/2026/11/so-funktionieren-n1bet-zahlungen-mit-visa-und-mastercard-im-casino",
+        "source": "Learningjquery.com",
+        "date": "2026-11-27T11:25:22Z"
+      },
+      {
+        "title": "Aufwind f\u00fcr Sammelklage: Weiteres Gericht erkl\u00e4rt Vodafone-Preiserh\u00f6hungsklausel f\u00fcr unwirksam",
+        "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Faufwind-fuer-sammelklage-weiteres-gericht-erklaert-vodafone-preiserhoehungsklausel-fuer-unwirksam-2611-215736.html&referer=https%3A%2F%2Ft.co%2Fbb5000ca83",
+        "source": "Golem.de",
+        "date": "2026-11-27T11:04:01Z"
+      },
+      {
+        "title": "Fujifilm instax mini Evo 2 | Schaal van Geven | Hybride camera moet analoog en digitaal combineren",
+        "url": "https://omny.fm/shows/tech-update/fujifilm-instax-mini-evo-2-schaal-van-geven-hybride-camera-moet-analoog-en-digitaal-combineren",
+        "source": "Omny.fm",
+        "date": "2026-11-27T11:00:00Z"
+      },
+      {
+        "title": "Black Friday Just Dropped \u2013 The Best Deals Here",
+        "url": "https://www.fujirumors.com/black-friday-just-dropped-the-best-deals-here/",
+        "source": "Fujirumors.com",
+        "date": "2026-11-27T10:43:26Z"
+      },
+      {
+        "title": "\"KLICK!\" \u2013 Meine eigene Android-App",
+        "url": "https://www.shopblogger.de/blog/archives/31658-KLICK!-Meine-eigene-Android-App.html",
+        "source": "Shopblogger.de",
+        "date": "2026-11-27T09:44:00Z"
+      },
+      {
+        "title": "Spielerschutz und Nutzungsbedingungen: Dein Start bei Foucault Test Analysis",
+        "url": "https://www.sinhalanet.net/spielerschutz-und-nutzungsbedingungen-dein-start-bei-foucault-test-analysis",
+        "source": "Sinhalanet.net",
+        "date": "2026-11-27T09:18:42Z"
+      },
+      {
+        "title": "Red Wings Still Playing Hardball With Rochette",
+        "url": "https://detroithockeynow.com/red-wings-still-playing-hardball-with-rochette/",
+        "source": "Detroithockeynow.com",
+        "date": "2026-11-27T09:00:00Z"
+      },
+      {
+        "title": "Neuralink Receives FDA Approval For 'Pivotal' Brain Implant Trial In ALS Patients",
+        "url": "https://biztoc.com/x/8477c925bd42c081",
+        "source": "Biztoc.com",
+        "date": "2026-11-27T08:50:16Z"
+      },
+      {
+        "title": "Angedachte Beute: Kalter Kaffee im Becher",
+        "url": "https://www.shopblogger.de/blog/archives/31412-Angedachte-Beute-Kalter-Kaffee-im-Becher.html",
+        "source": "Shopblogger.de",
+        "date": "2026-11-27T08:06:00Z"
+      },
+      {
+        "title": "Nvidia stopt met leveren AI-chips aan Zuidoost-Azi\u00eb",
+        "url": "https://omny.fm/shows/tech-update/nvidia-stopt-met-leveren-ai-chips-aan-zuidoost-azi",
+        "source": "Omny.fm",
+        "date": "2026-11-27T07:02:04Z"
+      },
+      {
+        "title": "Neuralink receives FDA approval for brain implant trial in paralyzed patients",
+        "url": "https://www.naturalnews.com/2026-11-27-neuralink-receives-fda-approval-brain-implant-paralyzed-patients.html",
+        "source": "Naturalnews.com",
+        "date": "2026-11-27T06:00:00Z"
+      },
+      {
+        "title": "Elon Musk'a Jesus-level brain chip technology earns new approval; says can be tested on patients with ...",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/elon-muska-jesus-level-brain-chip-technology-earns-new-approval-says-can-be-tested-on-patients-with-/articleshow/136210286.cms",
+        "source": "The Times of India",
+        "date": "2026-11-27T05:35:35Z"
+      },
+      {
+        "title": "Wie der Rentenstreit die Koalition spaltet",
+        "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/wie-der-rentenstreit-die-koalition-spaltet/",
+        "source": "POLITICO.eu",
+        "date": "2026-11-27T04:30:00Z"
+      },
+      {
+        "title": "Winnipeg soldiers honoured for daring parachute jump to aid CFB Wainwright rescue",
+        "url": "https://www.cbc.ca/news/canada/manitoba/winnipeg-soldiers-17-wing-cfb-wainwright-firefighters-presumptive-coverage-9.7438233",
+        "source": "CBC News",
+        "date": "2026-11-27T03:00:23Z"
+      },
+      {
+        "title": "8\u70b91\u6c2a\u4e28\u7f8e\u56e2\u3001\u6dd8\u5b9d\u95ea\u8d2d\u5168\u9762\u53d6\u6d88\u8d85\u65f6\u6263\u6b3e\uff1b\u738b\u5174\u5174\uff1a5\u523010\u5e74\u5185\u4e2d\u56fd\u673a\u5668\u4eba\u4ea7\u91cf\u6709\u671b\u8d85\u8fc7\u6c7d\u8f66\uff1b\u4e09\u53ea\u677e\u9f20\u5c3112\u4eba\u95f4\u6bdb\u576f\u5bbf\u820d\u81f4\u6b49",
+        "url": "https://36kr.com/p/4087256294160773?f=rss",
+        "source": "36kr.com",
+        "date": "2026-11-27T00:15:00Z"
+      },
+      {
+        "title": "The role of circadian clock dysfunction in Alzheimer disease pathogenesis",
+        "url": "https://www.nature.com/articles/s41583-026-01104-7",
+        "source": "Nature.com",
+        "date": "2026-11-27T00:00:00Z"
+      },
+      {
+        "title": "evaluation of putative adipose tissue browning in amyotrophic lateral sclerosis: an MRI and adipokine study",
+        "url": "https://www.nature.com/articles/s41598-026-66373-9",
+        "source": "Nature.com",
+        "date": "2026-11-27T00:00:00Z"
+      },
+      {
+        "title": "(g+) Alice Huang: Aus Chinas Provinz ins Zentrum des Nvidia-Skandals",
+        "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Falice-huang-aus-chinas-provinz-ins-zentrum-des-nvidia-skandals-2611-215704.html&referer=https%3A%2F%2Ft.co%2F8dcb830163",
+        "source": "Golem.de",
+        "date": "2026-11-26T17:00:02Z"
+      },
+      {
+        "title": "Anzeige: Bestseller zum neuen Bestpreis: DJI Osmo Action 4 erstmals f\u00fcr 170 Euro bei Amazon",
+        "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fanzeige-bestseller-zum-neuen-bestpreis-dji-osmo-action-4-erstmals-fuer-170-euro-bei-amazon-2611-215707.html&referer=https%3A%2F%2Ft.co%2F23e9ab43ce",
+        "source": "Golem.de",
+        "date": "2026-11-26T16:45:01Z"
+      },
+      {
+        "title": "H\u00f6henwind: Windpark auf 5.100 Meter H\u00f6he er\u00f6ffnet",
+        "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fhoehenwind-windpark-auf-5-100-meter-hoehe-eroeffnet-2611-215712.html&referer=https%3A%2F%2Ft.co%2Fffc30e5eea",
+        "source": "Golem.de",
+        "date": "2026-11-26T16:40:02Z"
+      },
+      {
+        "title": "Anzeige: Beliebter Plattenspieler mit Bluetooth von Sony und Vinyl im Amazon-Preisfall",
+        "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fanzeige-beliebter-plattenspieler-mit-bluetooth-von-sony-und-vinyl-im-amazon-preisfall-2611-215706.html&referer=https%3A%2F%2Ft.co%2Fe06f7d820e",
+        "source": "Golem.de",
+        "date": "2026-11-26T16:05:01Z"
+      }
+    ],
+    "generated_at": "2026-11-29T16:46:18.643719"
+  },
+  {
     "date": "2026-11-22",
     "week_of": "November 22, 2026",
     "digest_number": 46,
