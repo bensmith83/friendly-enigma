@@ -1,5 +1,45 @@
 [
   {
+    "id": "2612.07943v1",
+    "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+    "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that it remains up to date.",
+    "published": "2026-12-04T18:41:24Z",
+    "link": "http://arxiv.org/abs/2612.07943v1",
+    "authors": [
+      "Rapha\u00ebl Couronn\u00e9",
+      "Nicolas Berkouk",
+      "Beno\u00eet Marion",
+      "Javier Rojas Balderrama",
+      "Aur\u00e9lien Bellet",
+      "Antoine Boutet",
+      "Patrick Bordes",
+      "Tudor Cebere",
+      "Nicolas Charbonnier",
+      "Mathieu Dagr\u00e9ou",
+      "Thomas Darricau",
+      "Gohar Dashyan",
+      "Romain Darous",
+      "Gaspard Defr\u00e9ville",
+      "C\u00e9dric Eichler",
+      "Micha Gorelick",
+      "Corentin Larroche",
+      "Lucas Magnana",
+      "Hugo Mania",
+      "Mohamed Maouche",
+      "Hanene Brachemi Meftah",
+      "C\u00e9sar Pichon",
+      "Tom Seimandi",
+      "Lucas Serrano"
+    ],
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "ai_summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks.",
+    "selected_date": "2026-12-07"
+  },
+  {
     "id": "2612.06137v1",
     "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
     "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A State Tracker incrementally summarizes confirmed history into two isolated, verdict-free fields: Task Intent (user goals and restrictions) and Execution Environment (action progress and source-tagged observations), keeping pending tool arguments literal. A question-conditioned Signal Guard reads this state, the pending call, and typed safety questions in one forward pass, scoring all legal answer options in parallel with zero decoded tokens. Deterministic rules combine these signals, letting operators tune blocking strictness or append questions for unseen domains without retraining. Across four offline action-safety benchmarks, PrismGuard reaches up to 91.02% F1 and outperforms baselines by up to 10.60 F1 points on multi-step STAC attacks, while generative state compression cuts false-positive rates (FPR) on every benchmark by up to 22.95 percentage points over fixed truncation. On unseen contextual privacy risks (PrivacyLens), appending three questions to the frozen TS-Bench Guard yields 75.13% F1 at 10.73% FPR, outperforming prompt-adapted baselines by 3.89 to 49.75 F1 points with 57.63 points lower FPR than persistent security memory. In closed-loop deployments with host replanning, the same frozen Guard cuts Qwen3.6 attack success from 36.58% to 8.26% on AgentDojo and 36.36% to 15.19% on AgentDyn, retaining 89.41% AgentDojo benign utility at 138.7 ms mean Guard wait time, 5.2x to 115x faster than baselines.",
@@ -602,27 +642,5 @@
     ],
     "ai_summary": "Semantic communication (SemCom) using a relay node is considered, where the relay assists in conveying task-relevant information from a source to a destination, with meaning defined by classification labels. A joint end-to-end design of the source encoder, relay transformation, and destination decoders is developed to optimize both semantic inference accuracy and perceptual reconstruction quality for image data.",
     "selected_date": "2026-11-06"
-  },
-  {
-    "id": "2611.06682v1",
-    "title": "SecureGARD: Dynamic Ontology-Guided Governance for Secure Tool-Using LLM Agents",
-    "summary": "Tool-using large language model (LLM) agents translate model outputs into consequential actions, turning indirect prompt injection into an execution-security problem. Existing defenses constrain tool calls, trajectories, or information flows, but often leave action semantics, state dependencies, and evidence relations implicit, limiting generalization across heterogeneous tools and complicating safe updates. We present \\ours{}, a dynamic ontology-guided governance framework. \\ours{} grounds heterogeneous calls in a shared semantic representation and combines an executable ontology with episode-level task state to derive deterministic ready, waiting, and forbidden decisions. A waiting decision identifies an unmet but recoverable obligation, enabling bounded replanning without expanding the agent's authorization boundary. \\ours{} evolves its ontology offline from verified training executions. An offline LLM proposes instance-independent action--state axioms, which are accepted only if they address ontology errors exposed by training failures, preserve logical consistency and protected entailments, and pass held-out validation before the ontology is frozen. We evaluate \\ours{} on AgentDojo, ASB, and AgentDyn under benign and indirect prompt-injection settings. \\ours{} achieves a 0\\% attack success rate (ASR) across all three benchmarks while improving task utility under attack compared with existing baselines. These results show that explicit semantic governance can strengthen execution security without indiscriminate blocking.",
-    "published": "2026-11-04T15:51:30Z",
-    "link": "http://arxiv.org/abs/2611.06682v1",
-    "authors": [
-      "Guoqin Xiong",
-      "Shengtao Wen",
-      "Xiang Chen",
-      "Xinyi Zeng",
-      "Zhaoxin Fan",
-      "Wei Ye",
-      "Xiaofeng Cao",
-      "Sheng-Jun Huang"
-    ],
-    "categories": [
-      "cs.LG"
-    ],
-    "ai_summary": "Tool-using large language model (LLM) agents translate model outputs into consequential actions, turning indirect prompt injection into an execution-security problem. Existing defenses constrain tool calls, trajectories, or information flows, but often leave action semantics, state dependencies, and evidence relations implicit, limiting generalization across heterogeneous tools and complicating safe updates.",
-    "selected_date": "2026-11-05"
   }
 ]
