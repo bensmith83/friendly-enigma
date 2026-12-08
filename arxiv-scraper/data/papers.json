@@ -1,5 +1,24 @@
 [
   {
+    "id": "2612.11328v1",
+    "title": "Chameleon: Compute in HE, Re-encode via MPC for Private Transformer Inference",
+    "summary": "Privacy-preserving Transformer inference seeks to protect both user inputs and proprietary model parameters while revealing only the prescribed output. Existing hybrid systems typically evaluate linear operators with homomorphic encryption (HE) and nonlinear operators with secure multiparty computation (MPC), but interactive nonlinear evaluation makes inference highly sensitive to network latency. We present Chameleon, a low-interaction hybrid framework that evaluates all Transformer operators in HE while restricting MPC to secure re-encoding and refresh at selected HE-block boundaries, thereby replacing frequent operator-level interaction with sparse block-level interaction. Realizing this design efficiently, however, is challenging because different operators favor different HE representations, while matrix-multiplication placement and modulus-chain provisioning critically affect homomorphic cost. Chameleon addresses this challenge with HE Computation, MPC Re-encoding (HCMR), whose dedicated execution rules enable efficient composition of heterogeneous HE representations while avoiding model-wide bootstrapping. To accelerate matrix-heavy blocks, Chameleon further introduces subring-adaptive SinC packing for BLAS-reduced matrix multiplication, packing independent block-product tasks into otherwise unused SinC capacity without modifying the underlying matrix-multiplication kernels. In matched CPU experiments, Chameleon achieves up to 4.0$\\times$ and 3.5$\\times$ speedups over BLB and BumbleBee. On BERT-base, it uses 22.8$\\times$ and 32.6$\\times$ fewer interaction rounds than BLB and BOLT. At 400 Mbps, raising RTT from 0.5 to 120 ms adds only 16 seconds, versus 4.9 and 10.9 minutes for BLB and BumbleBee.",
+    "published": "2026-12-07T15:44:51Z",
+    "link": "http://arxiv.org/abs/2612.11328v1",
+    "authors": [
+      "Caokai Liang",
+      "Xinyuan Qian",
+      "Xiangfu Song",
+      "Hongwei Li",
+      "Guowen Xu"
+    ],
+    "categories": [
+      "cs.CR"
+    ],
+    "ai_summary": "Privacy-preserving Transformer inference seeks to protect both user inputs and proprietary model parameters while revealing only the prescribed output. Existing hybrid systems typically evaluate linear operators with homomorphic encryption (HE) and nonlinear operators with secure multiparty computation (MPC), but interactive nonlinear evaluation makes inference highly sensitive to network latency.",
+    "selected_date": "2026-12-08"
+  },
+  {
     "id": "2612.07943v1",
     "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
     "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that it remains up to date.",
@@ -621,26 +640,5 @@
     ],
     "ai_summary": "As large language models (LLMs) are increasingly deployed as general-purpose conversational assistants, they must handle diverse user requests while reliably refusing harmful ones. Jailbreak attacks craft adversarial instructions or conversational contexts to elicit unsafe responses despite these safeguards.",
     "selected_date": "2026-11-07"
-  },
-  {
-    "id": "2611.08155v1",
-    "title": "AI-Native Task-Oriented Semantic Communications over a Relay: Benefits and Vulnerabilities",
-    "summary": "Semantic communication (SemCom) using a relay node is considered, where the relay assists in conveying task-relevant information from a source to a destination, with meaning defined by classification labels. A joint end-to-end design of the source encoder, relay transformation, and destination decoders is developed to optimize both semantic inference accuracy and perceptual reconstruction quality for image data. Relay-assisted schemes are shown to outperform direct transmission, with gains that become more pronounced in low signal-to-noise ratio (SNR) regimes across different relaying strategies. Alongside these performance benefits, however, a key security vulnerability introduced by the relay is identified, and a Byzantine attack is formulated in which the relay injects structured, learned perturbations into its transmitted signal. The attack operates on intermediate communication representations subject to channel effects, with perturbations generated through a learned mapping applied at test time. It is shown to significantly degrade semantic inference accuracy at the destination. These results reveal a clear trade-off between SemCom gains and security risks in relay-assisted systems, motivating the need for secure relay designs that account for insider threats.",
-    "published": "2026-11-05T15:14:59Z",
-    "link": "http://arxiv.org/abs/2611.08155v1",
-    "authors": [
-      "Yalin E. Sagduyu",
-      "Tugba Erpek",
-      "Aylin Yener"
-    ],
-    "categories": [
-      "cs.IT",
-      "cs.CR",
-      "cs.LG",
-      "cs.NI",
-      "eess.SP"
-    ],
-    "ai_summary": "Semantic communication (SemCom) using a relay node is considered, where the relay assists in conveying task-relevant information from a source to a destination, with meaning defined by classification labels. A joint end-to-end design of the source encoder, relay transformation, and destination decoders is developed to optimize both semantic inference accuracy and perceptual reconstruction quality for image data.",
-    "selected_date": "2026-11-06"
   }
 ]
