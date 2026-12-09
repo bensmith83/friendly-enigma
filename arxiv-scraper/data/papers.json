@@ -1,5 +1,22 @@
 [
   {
+    "id": "2612.13633v1",
+    "title": "Safe Deployment-Time Learning from Untrusted Users",
+    "summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. These checks open two attack channels. An adversary who names a new class first and steers the LLM gets it absorbed by an existing one without a wrong label, misnaming up to 89.1% of its test images. One that shows only images the VLM accepts under a wrong name gets almost all false labels learned. We propose SafeDTL, where the agent's visual evidence decides: the learner consents before a label joins a known class, an LLM synonym verdict stays a proposal until images under both names look alike, and repeatedly refuted claims are removed. Given the best of several attacker strings in full, a real LLM (GPT-5.6 Terra) proves as steerable as our worst case, and prompt hardening leaves the channel open. Across four benchmarks, SafeDTL holds the first attack to at most 2.2% and camouflaged false labels to at most 26.2% (DTL: 95.0-100.0%), changing clean accuracy by -1.1 to +2.0 points.",
+    "published": "2026-12-08T18:23:03Z",
+    "link": "http://arxiv.org/abs/2612.13633v1",
+    "authors": [
+      "Derda Kaymak",
+      "Bing Liu"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "ai_summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one.",
+    "selected_date": "2026-12-09"
+  },
+  {
     "id": "2612.11328v1",
     "title": "Chameleon: Compute in HE, Re-encode via MPC for Private Transformer Inference",
     "summary": "Privacy-preserving Transformer inference seeks to protect both user inputs and proprietary model parameters while revealing only the prescribed output. Existing hybrid systems typically evaluate linear operators with homomorphic encryption (HE) and nonlinear operators with secure multiparty computation (MPC), but interactive nonlinear evaluation makes inference highly sensitive to network latency. We present Chameleon, a low-interaction hybrid framework that evaluates all Transformer operators in HE while restricting MPC to secure re-encoding and refresh at selected HE-block boundaries, thereby replacing frequent operator-level interaction with sparse block-level interaction. Realizing this design efficiently, however, is challenging because different operators favor different HE representations, while matrix-multiplication placement and modulus-chain provisioning critically affect homomorphic cost. Chameleon addresses this challenge with HE Computation, MPC Re-encoding (HCMR), whose dedicated execution rules enable efficient composition of heterogeneous HE representations while avoiding model-wide bootstrapping. To accelerate matrix-heavy blocks, Chameleon further introduces subring-adaptive SinC packing for BLAS-reduced matrix multiplication, packing independent block-product tasks into otherwise unused SinC capacity without modifying the underlying matrix-multiplication kernels. In matched CPU experiments, Chameleon achieves up to 4.0$\\times$ and 3.5$\\times$ speedups over BLB and BumbleBee. On BERT-base, it uses 22.8$\\times$ and 32.6$\\times$ fewer interaction rounds than BLB and BOLT. At 400 Mbps, raising RTT from 0.5 to 120 ms adds only 16 seconds, versus 4.9 and 10.9 minutes for BLB and BumbleBee.",
@@ -621,24 +638,5 @@
     ],
     "ai_summary": "Behavioral biometrics have emerged as a promising complement to traditional physiological biometrics by leveraging dynamic human characteristics. These modalities offer advantages including continuous authentication, inherent liveness detection, and greater resistance to credential theft and other spoofing attacks.",
     "selected_date": "2026-11-08"
-  },
-  {
-    "id": "2611.07530v1",
-    "title": "JailBound: FOL-Guided Jailbreak Evaluation for Exploring LLM Behavioral Boundaries",
-    "summary": "As large language models (LLMs) are increasingly deployed as general-purpose conversational assistants, they must handle diverse user requests while reliably refusing harmful ones. Jailbreak attacks craft adversarial instructions or conversational contexts to elicit unsafe responses despite these safeguards. However, existing jailbreak benchmarks often rely on manually designed or collected prompts, making it difficult to systematically extend coverage to new threat conditions. Moreover, existing attack search methods typically optimize for attack success rate (ASR), providing limited insight into how model behavior changes locally between safe refusal and unsafe response. To address these limitations, we present JailBound, a unified jailbreak evaluation framework that combines automated benchmark construction with first-order loss (FOL)-guided dual-branch search. JailBound organizes threats by risk category, application domain, and attack type. Conditioned on this taxonomy, a fine-tuned meta-attack generator synthesizes evaluation prompts across diverse threat conditions. FOL serves as a local sensitivity signal for exploring high-value attack states and behavior-sensitive states. We evaluate JailBound across 46 LLMs from 13 model families under a unified experimental protocol. Under matched settings, the High-Value Branch improves average ASR over a ZOL-only baseline by 5.1 and 4.9 percentage points across the two evaluation settings. Under local perturbations, states from the Safety-Sensitivity Branch exhibit higher behavioral flip rates than those from the High-Value Branch across all tested radii for JailBound and S-Eval, indicating greater local sensitivity of judge-assigned safety labels. Warning: this paper includes examples that may be offensive or harmful.",
-    "published": "2026-11-05T06:41:14Z",
-    "link": "http://arxiv.org/abs/2611.07530v1",
-    "authors": [
-      "Fazong Wu",
-      "Xin Wang",
-      "Ming Yang",
-      "Zhenyong Zhang",
-      "Xiaoming Wu"
-    ],
-    "categories": [
-      "cs.CR"
-    ],
-    "ai_summary": "As large language models (LLMs) are increasingly deployed as general-purpose conversational assistants, they must handle diverse user requests while reliably refusing harmful ones. Jailbreak attacks craft adversarial instructions or conversational contexts to elicit unsafe responses despite these safeguards.",
-    "selected_date": "2026-11-07"
   }
 ]
