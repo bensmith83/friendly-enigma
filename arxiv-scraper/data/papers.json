@@ -14,6 +14,23 @@
       "cs.AI"
     ],
     "ai_summary": "Network domain specific Intrusion Detection Systems(IDS) have diversified to target specific domains or specific attacks per domain, creating a large number of them. Different features, protocols and data scales are the major contributing factors towards this direction.",
+    "selected_date": "2026-12-13"
+  },
+  {
+    "id": "2612.17175v1",
+    "title": "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning",
+    "summary": "Network domain specific Intrusion Detection Systems(IDS) have diversified to target specific domains or specific attacks per domain, creating a large number of them. Different features, protocols and data scales are the major contributing factors towards this direction. In This study, we propose a cross domain Scalable, generalizable, and transferrable framework we call SGT-CD-IDS-FI_V2 for detecting attacks on three network domains (general, MQTT protocol, and Industrial IoT) for the purpose of centralizing these IDS systems and detecting invariant features across the network types using deep learning (DL). We carefully selected 3 datasets from different domains( CICIDS_2017, MQTT_IDS_2020, and Wustl_IIoT_2021) involving 15 individual scenarios containing 13 attacks within their binary classification data for generalizability, alongside 3 merged scenarios for scalability test and as 6 pairs for train-on- source test on target transferability test. A Neural network architecture with the Adam solver is used for the generalizability and scalability scenarios(15 + 3), followed by a Domain Adversarial NN(DANN) for Transfer Learning(TL) cross-domain transferability test (3 datasets, 6 source-target pairs) in which we conducted 3 experiments in with a total of 18 executions. The NN-Adam achieved high performance in 12 performance metrics across the generalizability and scalability tests, and DANN_3 meaningfully transferred in two source-target pairs.",
+    "published": "2026-12-10T17:40:03Z",
+    "link": "http://arxiv.org/abs/2612.17175v1",
+    "authors": [
+      "Georg Thamer Francis",
+      "Selim Akyokus"
+    ],
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "ai_summary": "Network domain specific Intrusion Detection Systems(IDS) have diversified to target specific domains or specific attacks per domain, creating a large number of them. Different features, protocols and data scales are the major contributing factors towards this direction.",
     "selected_date": "2026-12-12"
   },
   {
@@ -611,29 +628,5 @@
     ],
     "ai_summary": "Large language models (LLMs) have shown strong capabilities across diverse applications, making both safety and utility essential for reliable deployment. Jailbreak attacks use diverse forms of adversarial prompting to bypass alignment safeguards and induce LLMs to generate harmful responses.",
     "selected_date": "2026-11-11"
-  },
-  {
-    "id": "2611.12479v1",
-    "title": "Brief introduction to post-quantum cryptography in industrial applications",
-    "summary": "The development of Post-Quantum Cryptography (PQC) is directly motivated by the necessity to secure information in the face of the quantum threat. This paper provides an overview of recent developments relevant to PQC adoption across several industrial applications, including IoT, healthcare, civil and infrastructure engineering, and defense. We present a brief, self-contained overview of PQC and its market positioning. We perform implementation experiments on selected quantum-safe methods and quantify several aspects, such as the quantum resources required to break common cryptographic schemes, as well as the performance of the most well-known PQC algorithms. We also discuss the resistance of different PQC classes to quantum attacks and the status of PQC implementations in different programming languages. Finally, we present benchmark results on KEMs and signature algorithms to help select the appropriate algorithm for a specific application based on criteria such as algorithm performance, data lifetime, and level of data sensitivity.",
-    "published": "2026-11-09T14:25:14Z",
-    "link": "http://arxiv.org/abs/2611.12479v1",
-    "authors": [
-      "Mateusz \u017barski",
-      "Jaros\u0142aw Miszczak",
-      "C\u00e9dric Crettaz",
-      "Adela Georgescu",
-      "Deepak V. Katkoria",
-      "Ruxandra F. Olimid",
-      "Mihai Prunescu",
-      "Maria Slim",
-      "Silviu Laurentiu Vasile",
-      "Stella Wohnig"
-    ],
-    "categories": [
-      "cs.CR"
-    ],
-    "ai_summary": "The development of Post-Quantum Cryptography (PQC) is directly motivated by the necessity to secure information in the face of the quantum threat. This paper provides an overview of recent developments relevant to PQC adoption across several industrial applications, including IoT, healthcare, civil and infrastructure engineering, and defense.",
-    "selected_date": "2026-11-10"
   }
 ]
