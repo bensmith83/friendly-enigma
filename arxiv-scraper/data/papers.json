@@ -1,5 +1,25 @@
 [
   {
+    "id": "2612.26283v1",
+    "title": "Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems",
+    "summary": "The security of agentic AI systems is inseparable from our ability to discover their vulnerabilities. In the absence of general robustness guarantees for agentic AI systems, security must be assessed empirically against adversaries of specified capability. The credibility of such assessments depends on the adversary's ability to both optimize attacks and adapt to deployed defenses. However, the composition of models, guardrails, and external tools into non-differentiable systems challenges conventional gradient-based adversarial optimization, even under white-box access. We posit that reinforcement learning (RL) provides the methodological foundation for addressing this problem. By formulating adversarial evaluation as sequential decision-making, RL recovers gradient-based optimization of attacker policies from observable system-level outcomes, without requiring gradients through the target system. We formally establish this property for adversarial prompt generation, even under binary attack-success feedback. This capability underpins both empirical security assessment and iterative adversarial hardening. We therefore advocate RL-driven adversarial evaluation and hardening as foundational practices for agentic AI security, emphasizing that security claims are only as credible as the adversaries against which they are tested.",
+    "published": "2026-12-16T10:12:26Z",
+    "link": "http://arxiv.org/abs/2612.26283v1",
+    "authors": [
+      "Ilias Tsingenopoulos",
+      "Shae McFadden",
+      "Abel Rodriguez Romero",
+      "Joppe Bos"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.CR",
+      "cs.LG"
+    ],
+    "ai_summary": "The security of agentic AI systems is inseparable from our ability to discover their vulnerabilities. In the absence of general robustness guarantees for agentic AI systems, security must be assessed empirically against adversaries of specified capability.",
+    "selected_date": "2026-12-17"
+  },
+  {
     "id": "2612.23988v1",
     "title": "Rethinking Capture for Security-Oriented Provenance",
     "summary": "Provenance supports security monitoring and forensics by capturing causal relationships between system objects and representing them as provenance graphs. On Linux, eBPF has become the preferred capture means for provenance, but key design decisions for security-oriented capture remain unsettled: i) where to capture in the kernel execution flow; ii) what kernel hooks to instrument; and iii) how to model objects as graph nodes. We analyze how these choices affect the portability, robustness, performance, and downstream usability of capture systems. We find recurring pitfalls in existing systems, such as unsound graphs due to incomplete node attributes, dangling edges, or kernel objects that cannot be uniquely identified without a patched kernel. From these findings, we derive recommendations for robustly capturing sound and concise graphs: i) capture at the Linux Security Module (LSM) interface, immune to TOCTOU attacks; ii) instrument a curated set of LSM hooks tailored to intrusion detection and forensics; and iii) version objects only on modification and identify them uniquely via an atomic UUID counter. We implement and empirically validate them in RECAP, a configurable LSM-based reference implementation instrumenting 43 LSM hooks. Against state-of-the-art baselines, our recommended design yields sound and $11$--$20\\times$ more concise graphs and improves performance by $7.6$--$13\\times$ for intrusion detection and by $4\\times$ for signature-based forensics, while reducing data loss and imposing similar or lower overhead. We release RECAP and a dataset of graphs captured by its variants and the compared systems in benign and malicious scenarios.",
@@ -595,25 +615,5 @@
     ],
     "ai_summary": "Decoder-only Large View Synthesis Models (LVSMs) with KV-cache have recently achieved state-of-the-art quality by regressing novel views from neural networks without reconstructing 3D geometry, while Test-Time Training (TTT) layers save computation but sacrifice quality. We propose Test-Time Baking (TTB), a strategy that learns to bake global scene information from cross-view attention into a lightweight MLP, enabling fast and high-fidelity novel-view decoding.",
     "selected_date": "2026-11-15"
-  },
-  {
-    "id": "2611.17065v1",
-    "title": "NonSense: On the (In)security of FPGA Anti-tamper Sensors",
-    "summary": "FPGAs are widely used in mission-critical systems, where a successful physical attack can have serious consequences. This makes resilience to such attacks a critical security requirement. To defend against active physical attacks, such as glitching attacks, modern FPGAs rely on on-chip sensors that detect these disturbances and trigger responses, such as key zeroization, before a device is compromised. These sensors are deployed as both hard-IP blocks and soft-IP cores, and their trustworthiness is often taken for granted. In this work, we challenge that assumption and argue that the sensors themselves are a fragile and underexplored attack surface. Drawing on recent results, we show that both the detection and response mechanisms of state-of-the-art sensors can be bypassed without invasive tampering. We further argue that sensor reliability is reduced by factors rarely captured in threat models, including the spatial and frequency-dependent behavior of the system's power delivery network, which can steer a fault to a target while sparing nearby sensors; environmental conditions such as temperature, which shift detection thresholds; and long-term aging, which drifts sensor calibration and may open silent detection gaps. Finally, we propose a set of countermeasures that harden detection and response mechanisms against these effects.",
-    "published": "2026-11-12T16:40:38Z",
-    "link": "http://arxiv.org/abs/2611.17065v1",
-    "authors": [
-      "Mehmet Ali Cetin",
-      "Fatemeh Khojasteh Dana",
-      "Saleh Khalaj Monfared",
-      "Nima Seyed Aghazadeh",
-      "Maryam Saadat Safa",
-      "Shahin Tajik"
-    ],
-    "categories": [
-      "cs.CR"
-    ],
-    "ai_summary": "FPGAs are widely used in mission-critical systems, where a successful physical attack can have serious consequences. This makes resilience to such attacks a critical security requirement.",
-    "selected_date": "2026-11-14"
   }
 ]
