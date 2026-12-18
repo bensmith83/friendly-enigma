@@ -1,5 +1,26 @@
 [
   {
+    "id": "2612.28701v1",
+    "title": "SIFT: Spatio-Temporal Poisoning Defense for Heterogeneous Federated Learning",
+    "summary": "Currently, extensive efforts have been made to defend against poisoning attacks in Federated Learning (FL). However, most existing defenses fall short in a more general and practical scenario, i.e., Non-IID FL. The core problem of current defenses lies in the fact that they are inherently incapable of distinguishing the natural drift induced by heterogeneous data distributions from the adversarial perturbations deliberately crafted by attackers. To address this, we propose \\sysname, a novel defense framework tailored to Non-IID poisoning attacks from a two-perspective consideration. First, we empirically observe that in contrast to traditional distance or angular metrics, the Wasserstein distance amplifies the disparity between the natural bias introduced by Non-IID data and adversarial perturbations. Therefore, we propose a Wasserstein distance-based distributional alignment strategy to quantify subtle, layer-wise gradient deviations, enabling the identification of malicious perturbations that may be obscured within normal client variability. Second, despite the data heterogeneity of Non-IID FL, the gradient evolution trajectory of benign clients tends to follow a consistent direction over time, whereas malicious clients continue to generate gradients that deviate from the expected trajectory as much as possible to reduce the performance of the global model, leading to relative randomness of gradients. Leveraging this insight, {\\sysname} designs an adaptive discriminative gap amplification mechanism, which dynamically calibrates per-client detection thresholds by tracking long-term behavioral biases. Extensive experiments on standard FL benchmarks evaluate the effectiveness of {\\sysname}. Specifically, under Non-IID settings, {\\sysname} achieves an average TPR of 96.24\\% and an average FPR of 2.37\\%, significantly outperforming state-of-the-art defenses.",
+    "published": "2026-12-17T13:51:45Z",
+    "link": "http://arxiv.org/abs/2612.28701v1",
+    "authors": [
+      "Jingchun Zhang",
+      "Zhuoran Ma",
+      "Yang Wei",
+      "Yilong Yang",
+      "Peilin Han",
+      "Zhiquan Liu",
+      "Zhuo Ma"
+    ],
+    "categories": [
+      "cs.CR"
+    ],
+    "ai_summary": "Currently, extensive efforts have been made to defend against poisoning attacks in Federated Learning (FL). However, most existing defenses fall short in a more general and practical scenario, i.e., Non-IID FL.",
+    "selected_date": "2026-12-18"
+  },
+  {
     "id": "2612.26283v1",
     "title": "Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems",
     "summary": "The security of agentic AI systems is inseparable from our ability to discover their vulnerabilities. In the absence of general robustness guarantees for agentic AI systems, security must be assessed empirically against adversaries of specified capability. The credibility of such assessments depends on the adversary's ability to both optimize attacks and adapt to deployed defenses. However, the composition of models, guardrails, and external tools into non-differentiable systems challenges conventional gradient-based adversarial optimization, even under white-box access. We posit that reinforcement learning (RL) provides the methodological foundation for addressing this problem. By formulating adversarial evaluation as sequential decision-making, RL recovers gradient-based optimization of attacker policies from observable system-level outcomes, without requiring gradients through the target system. We formally establish this property for adversarial prompt generation, even under binary attack-success feedback. This capability underpins both empirical security assessment and iterative adversarial hardening. We therefore advocate RL-driven adversarial evaluation and hardening as foundational practices for agentic AI security, emphasizing that security claims are only as credible as the adversaries against which they are tested.",
@@ -592,28 +613,5 @@
     ],
     "ai_summary": "Open driving releases and usage-based insurance programs often claim to prevent privacy breaches by omitting GPS records when sharing or collecting vehicle data. However, removing GPS coordinates from driving logs does not erase the location information carried by vehicle signals.",
     "selected_date": "2026-11-16"
-  },
-  {
-    "id": "2611.17331v1",
-    "title": "TTB: Test-time Baking for Efficient Rendering of Decoder-only View Synthesis Models",
-    "summary": "Decoder-only Large View Synthesis Models (LVSMs) with KV-cache have recently achieved state-of-the-art quality by regressing novel views from neural networks without reconstructing 3D geometry, while Test-Time Training (TTT) layers save computation but sacrifice quality. We propose Test-Time Baking (TTB), a strategy that learns to bake global scene information from cross-view attention into a lightweight MLP, enabling fast and high-fidelity novel-view decoding. The first key is to repurpose the fast-weight MLP of TTT to learn the cross-view attention mapping explicitly from its input-output pairs, rather than replacing attention entirely, achieving the same rendering efficiency as TTT while delivering substantially higher quality. The second key addresses a modality misalignment between context prefilling and novel-view rendering: we disentangle context tokens into camera-only context rendering tokens to serve as TTB input, and context ground-truth tokens with image content to serve as the TTB mapping target, ensuring the baked MLPs are relieved of the modality generalization challenge between context and novel-view processing. Our method achieves up to **23x** rendering speedup with quality on par with the state-of-the-art across several benchmarks. Project page: https://test-time-baking.github.io",
-    "published": "2026-11-12T18:59:52Z",
-    "link": "http://arxiv.org/abs/2611.17331v1",
-    "authors": [
-      "Chin-Yang Lin",
-      "Ryo Hachiuma",
-      "Jaesung Choe",
-      "Min-Hung Chen",
-      "Yu-Chiang Frank Wang",
-      "Yen-Yu Lin",
-      "Wei-Chen Chiu",
-      "Yu-Lun Liu",
-      "Cheng Sun"
-    ],
-    "categories": [
-      "cs.CV"
-    ],
-    "ai_summary": "Decoder-only Large View Synthesis Models (LVSMs) with KV-cache have recently achieved state-of-the-art quality by regressing novel views from neural networks without reconstructing 3D geometry, while Test-Time Training (TTT) layers save computation but sacrifice quality. We propose Test-Time Baking (TTB), a strategy that learns to bake global scene information from cross-view attention into a lightweight MLP, enabling fast and high-fidelity novel-view decoding.",
-    "selected_date": "2026-11-15"
   }
 ]
