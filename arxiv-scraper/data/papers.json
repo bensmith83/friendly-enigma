@@ -1,5 +1,33 @@
 [
   {
+    "id": "2612.28757v1",
+    "title": "VLMVaccine: A Defense Against Jailbreak Attacks on Vision-Language Models Preserving Legitimate Functionality and Inference Efficiency",
+    "summary": "Compared with text-only large language models, vision-language models support visual perception through multimodal inputs, but this capability also expands the attack surface for jailbreak attacks. Existing jailbreak defenses for VLMs achieve defensive effectiveness at the expense of practical deployability. In this paper, we first redefine the objective of jailbreak defenses as a balanced triangular trade-off among strong defensive effectiveness against jailbreak, preservation of legitimate functionality for benign usage, and high inference efficiency. Guided by the triangular objectives, this paper proposes \\textbf{VLMVaccine}, a LoRA-adapter-based model vaccine against jailbreak attacks on VLMs. To defend against diverse jailbreak attacks without compromising legitimate functionality, VLMVaccine adopts a divide-and-conquer strategy customized for distinct jailbreak categories. Dedicated model vaccines, each aligned with a specific jailbreak category, are fine-tuned on hybrid data to robustly protect vulnerable modules. During inference, the lightweight LoRA-based model vaccines incur negligible computational overhead. Experimental results across multiple benchmark datasets demonstrate that VLMVaccine outperforms existing jailbreak defense methods on defense effectiveness while preserving legitimate functionality and inference efficiency.",
+    "published": "2026-12-17T14:17:25Z",
+    "link": "http://arxiv.org/abs/2612.28757v1",
+    "authors": [
+      "Hongyi Miao",
+      "Jun Jia",
+      "Wei Sun",
+      "Dandan Zhu",
+      "Qian Li",
+      "Kun Zhu",
+      "Linhan Cao",
+      "Yingjie Zhou",
+      "Yunhao Li",
+      "Menghan Hu",
+      "Yucheng Zhu",
+      "Hua Yang",
+      "Zhi Liu",
+      "Guangtao Zhai"
+    ],
+    "categories": [
+      "cs.CR"
+    ],
+    "ai_summary": "Compared with text-only large language models, vision-language models support visual perception through multimodal inputs, but this capability also expands the attack surface for jailbreak attacks. Existing jailbreak defenses for VLMs achieve defensive effectiveness at the expense of practical deployability.",
+    "selected_date": "2026-12-19"
+  },
+  {
     "id": "2612.28701v1",
     "title": "SIFT: Spatio-Temporal Poisoning Defense for Heterogeneous Federated Learning",
     "summary": "Currently, extensive efforts have been made to defend against poisoning attacks in Federated Learning (FL). However, most existing defenses fall short in a more general and practical scenario, i.e., Non-IID FL. The core problem of current defenses lies in the fact that they are inherently incapable of distinguishing the natural drift induced by heterogeneous data distributions from the adversarial perturbations deliberately crafted by attackers. To address this, we propose \\sysname, a novel defense framework tailored to Non-IID poisoning attacks from a two-perspective consideration. First, we empirically observe that in contrast to traditional distance or angular metrics, the Wasserstein distance amplifies the disparity between the natural bias introduced by Non-IID data and adversarial perturbations. Therefore, we propose a Wasserstein distance-based distributional alignment strategy to quantify subtle, layer-wise gradient deviations, enabling the identification of malicious perturbations that may be obscured within normal client variability. Second, despite the data heterogeneity of Non-IID FL, the gradient evolution trajectory of benign clients tends to follow a consistent direction over time, whereas malicious clients continue to generate gradients that deviate from the expected trajectory as much as possible to reduce the performance of the global model, leading to relative randomness of gradients. Leveraging this insight, {\\sysname} designs an adaptive discriminative gap amplification mechanism, which dynamically calibrates per-client detection thresholds by tracking long-term behavioral biases. Extensive experiments on standard FL benchmarks evaluate the effectiveness of {\\sysname}. Specifically, under Non-IID settings, {\\sysname} achieves an average TPR of 96.24\\% and an average FPR of 2.37\\%, significantly outperforming state-of-the-art defenses.",
@@ -592,26 +620,5 @@
     ],
     "ai_summary": "Cyber-range and capture-the-flag scenario construction remains labor-intensive because authors must coordinate infrastructure, vulnerable services, attack paths, artifacts, and success conditions. LLMs can propose detailed exercises, but plausible descriptions do not guarantee deployable software or verifiable objectives.",
     "selected_date": "2026-11-17"
-  },
-  {
-    "id": "2611.18442v1",
-    "title": "CANTraj: Recovering Vehicle Trajectories from CAN Signals in Naturalistic Driving",
-    "summary": "Open driving releases and usage-based insurance programs often claim to prevent privacy breaches by omitting GPS records when sharing or collecting vehicle data. However, removing GPS coordinates from driving logs does not erase the location information carried by vehicle signals. While prior route-inference attacks have demonstrated that speed, steering, and driving events can be matched to road networks to reconstruct trajectories, existing studies rely on inconsistent prior assumptions and evaluation metrics and are tested only on small, restricted datasets, making their results difficult to compare and their real-world effectiveness uncertain. We release CANTraj, a naturalistic driving dataset pairing decoded CAN events with time-aligned GNSS trajectories (3,940 drives, 454 drivers), and CANTraj-Bench for evaluating trajectory recovery (3,675 drives, 431 drivers, 1,380 hours, 85,919 km). On 776 evaluation drives from 94 unseen drivers, we compare six re-implemented attacks and benchmark baselines under explicit information-access protocols, paired comparisons, and metrics incorporating failures. Experiments show that combining steering signals with road-network constraints yields the largest gain: With a known start and heading, adding steering to speed raises the online map filter's five-minute route recovery from 56% to 87%, with a median average displacement error of 43 m versus 921 m for map-free dead reckoning. Offline beam search recovers 88% of test routes with the heading and 81% without it. Because methods fail on different windows, we also evaluate an LLM harness that selects among candidate routes on 659 five-minute windows; its best configuration recovers 79% of routes on test and 83% on few-shot, outperforming the best baseline on test and matching it on few-shot. Data and code at huggingface.co/datasets/HenryYHW/CANTraj and github.com/WangYuHang-cmd/GPS--CAN.",
-    "published": "2026-11-13T17:17:13Z",
-    "link": "http://arxiv.org/abs/2611.18442v1",
-    "authors": [
-      "Yuhang Wang",
-      "Jingxin Yang",
-      "Chuheng Wei",
-      "Suyang Chen",
-      "Haozhuang Chi",
-      "Hao Zhou"
-    ],
-    "categories": [
-      "cs.CR",
-      "cs.DB"
-    ],
-    "ai_summary": "Open driving releases and usage-based insurance programs often claim to prevent privacy breaches by omitting GPS records when sharing or collecting vehicle data. However, removing GPS coordinates from driving logs does not erase the location information carried by vehicle signals.",
-    "selected_date": "2026-11-16"
   }
 ]
