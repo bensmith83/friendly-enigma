@@ -1,5 +1,26 @@
 [
   {
+    "id": "2612.28701v1",
+    "title": "SIFT: Spatio-Temporal Poisoning Defense for Heterogeneous Federated Learning",
+    "summary": "Currently, extensive efforts have been made to defend against poisoning attacks in Federated Learning (FL). However, most existing defenses fall short in a more general and practical scenario, i.e., Non-IID FL. The core problem of current defenses lies in the fact that they are inherently incapable of distinguishing the natural drift induced by heterogeneous data distributions from the adversarial perturbations deliberately crafted by attackers. To address this, we propose \\sysname, a novel defense framework tailored to Non-IID poisoning attacks from a two-perspective consideration. First, we empirically observe that in contrast to traditional distance or angular metrics, the Wasserstein distance amplifies the disparity between the natural bias introduced by Non-IID data and adversarial perturbations. Therefore, we propose a Wasserstein distance-based distributional alignment strategy to quantify subtle, layer-wise gradient deviations, enabling the identification of malicious perturbations that may be obscured within normal client variability. Second, despite the data heterogeneity of Non-IID FL, the gradient evolution trajectory of benign clients tends to follow a consistent direction over time, whereas malicious clients continue to generate gradients that deviate from the expected trajectory as much as possible to reduce the performance of the global model, leading to relative randomness of gradients. Leveraging this insight, {\\sysname} designs an adaptive discriminative gap amplification mechanism, which dynamically calibrates per-client detection thresholds by tracking long-term behavioral biases. Extensive experiments on standard FL benchmarks evaluate the effectiveness of {\\sysname}. Specifically, under Non-IID settings, {\\sysname} achieves an average TPR of 96.24\\% and an average FPR of 2.37\\%, significantly outperforming state-of-the-art defenses.",
+    "published": "2026-12-17T13:51:45Z",
+    "link": "http://arxiv.org/abs/2612.28701v1",
+    "authors": [
+      "Jingchun Zhang",
+      "Zhuoran Ma",
+      "Yang Wei",
+      "Yilong Yang",
+      "Peilin Han",
+      "Zhiquan Liu",
+      "Zhuo Ma"
+    ],
+    "categories": [
+      "cs.CR"
+    ],
+    "ai_summary": "Currently, extensive efforts have been made to defend against poisoning attacks in Federated Learning (FL). However, most existing defenses fall short in a more general and practical scenario, i.e., Non-IID FL.",
+    "selected_date": "2026-12-20"
+  },
+  {
     "id": "2612.28757v1",
     "title": "VLMVaccine: A Defense Against Jailbreak Attacks on Vision-Language Models Preserving Legitimate Functionality and Inference Efficiency",
     "summary": "Compared with text-only large language models, vision-language models support visual perception through multimodal inputs, but this capability also expands the attack surface for jailbreak attacks. Existing jailbreak defenses for VLMs achieve defensive effectiveness at the expense of practical deployability. In this paper, we first redefine the objective of jailbreak defenses as a balanced triangular trade-off among strong defensive effectiveness against jailbreak, preservation of legitimate functionality for benign usage, and high inference efficiency. Guided by the triangular objectives, this paper proposes \\textbf{VLMVaccine}, a LoRA-adapter-based model vaccine against jailbreak attacks on VLMs. To defend against diverse jailbreak attacks without compromising legitimate functionality, VLMVaccine adopts a divide-and-conquer strategy customized for distinct jailbreak categories. Dedicated model vaccines, each aligned with a specific jailbreak category, are fine-tuned on hybrid data to robustly protect vulnerable modules. During inference, the lightweight LoRA-based model vaccines incur negligible computational overhead. Experimental results across multiple benchmark datasets demonstrate that VLMVaccine outperforms existing jailbreak defense methods on defense effectiveness while preserving legitimate functionality and inference efficiency.",
@@ -602,23 +623,5 @@
     ],
     "ai_summary": "GPUs are the main platform for large-scale machine learning and power the largest supercomputers. Their load/store units (LSUs) often determine kernel performance and have been exploited in prior attacks.",
     "selected_date": "2026-11-18"
-  },
-  {
-    "id": "2611.21579v1",
-    "title": "ScenarioForge: Resource-Grounded Generation and Execution Validation of Cyber Exercises",
-    "summary": "Cyber-range and capture-the-flag scenario construction remains labor-intensive because authors must coordinate infrastructure, vulnerable services, attack paths, artifacts, and success conditions. LLMs can propose detailed exercises, but plausible descriptions do not guarantee deployable software or verifiable objectives. We present ScenarioForge, which turns high-level requirements into resource-grounded topologies, services, traffic, segmentation, and challenge chains, then instantiates and validates them in the Common Open Research Emulator (CORE). The ScenarioForge Execution Dataset contains 226 materialized scenarios covering 294 Vulhub images and all 85 custom-built challenge-resource generators developed with our AI-assisted scaffolding. All 226 passed construction, preview, sequencing, deployment, strict runtime validation, and live artifact checks; their 867 steps, each an individually verifiable challenge objective, comprise 457 vulnerability-backed and 410 generated-resource-backed instances. In a separate 50-prompt matched benchmark, ScenarioForge+Qwen3.8 and ScenarioForge+GPT5.6 each achieved 50/50 (100%) topology/build success and 160/160 intent fields; direct frontier generation reached 41/50 builds and 147/160 fields only with the full cumulative scaffold: structure, vocabulary, policy, and container-image guidance. The test still omitted ScenarioForge's downstream challenge-resource generation, dependency/flag sequencing, deployment, and live validation. The artifacts support operationally rich, reproducible exercises for training and evaluation.",
-    "published": "2026-11-16T18:49:56Z",
-    "link": "http://arxiv.org/abs/2611.21579v1",
-    "authors": [
-      "Jaime C. Acosta",
-      "Anantaa Kotal",
-      "Aritran Piplai"
-    ],
-    "categories": [
-      "cs.CR",
-      "cs.AI"
-    ],
-    "ai_summary": "Cyber-range and capture-the-flag scenario construction remains labor-intensive because authors must coordinate infrastructure, vulnerable services, attack paths, artifacts, and success conditions. LLMs can propose detailed exercises, but plausible descriptions do not guarantee deployable software or verifiable objectives.",
-    "selected_date": "2026-11-17"
   }
 ]
