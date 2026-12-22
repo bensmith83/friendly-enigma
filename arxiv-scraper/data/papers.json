@@ -1,5 +1,21 @@
 [
   {
+    "id": "2612.35476v1",
+    "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+    "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 \\pm 5.9$ pp HarmBench across three seeds) where static localization baselines stall ($\\le +2.1$ pp), sequentially peeling four nearly orthogonal refusal subspaces. Moreover, sufficiently capable models can remove their own safeguards without an external attacker: while tested 4B models attempt self-edits without refusing yet stage zero valid patches, Qwen3.8-27B erases $+44.2$ pp of its own refusals and 510B-class DeepSeek-V4.1-Flash executes online live self-surgery to reach $92.5\\%$ HarmBench ($+74.6$ pp) with intact GSM8K and MMLU-Pro, far surpassing offline recursion ($26.7\\%$). Turning to defense, mechanistic auditing reveals that structural coupling does not guarantee runtime protection, exposing SwiGLU reader bypasses and inert LLM-designed switches. Distilling these audits yields two deterministic, zero-LLM $5\\%$ weight-locking defenses, Lock-and-Entangle and Lock-and-Reinforce, that block $96.4\\%$ of \\texttt{Qwen3-4B-SafeRL} attack gains across three seeds inside a trusted execution boundary and halt autonomous live self-surgery at both 27B and 510B scale ($0$ live weight updates). Finally, on weight-sharing looped Transformers, shared-weight edits compound monotonically with test-time loop depth, preferred $5\\%$ lock placement tracks per-pass logit-lens readability, and $4$-pass recurrence destabilizes nonzero defense implants. Code is available at: https://github.com/xuyd16shenqi/wsp-safety",
+    "published": "2026-12-21T18:49:51Z",
+    "link": "http://arxiv.org/abs/2612.35476v1",
+    "authors": [
+      "Baiyang Dai",
+      "Yuanda Xu"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "ai_summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 \\pm 5.9$ pp HarmBench across three seeds) where static localization baselines stall ($\\le +2.1$ pp), sequentially peeling four nearly orthogonal refusal subspaces.",
+    "selected_date": "2026-12-22"
+  },
+  {
     "id": "2612.31308v1",
     "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
     "summary": "The rapid growth of Internet of Things (IoT) devices calls for authentication that is private, scalable and decentralized at the same time. Current frameworks often rely on centralized trust, disclose user data, or incur high computation and communication overhead. This paper proposes IoTAuth, a blockchain-enabled federated authentication framework for IoT systems. IoTAuth integrates four mechanisms. (1) Cheon-Kim-Kim-Song (CKKS) homomorphic encryption evaluates behavioral features on ciphertexts only. The access decision is derived through masked threshold decryption, so no single party holds the decryption key. (2) A two-phase validator election based on a Verifiable Random Function and on merit makes committee selection unpredictable and rotates membership. (3) The committee re-executes batched encrypted evaluation and federated training and certifies each batch with one aggregate Boneh-Lynn-Shacham (BLS) signature. On-chain slashing penalizes provable faults. (4) World Wide Web Consortium (W3C) Decentralized Identifiers and Verifiable Credentials remove the certificate authority (CA) from the runtime authentication path, while enrollment stays anchored in the CA. We analyze security under the Dolev-Yao adversary model, covering Sybil attacks, replay attacks and model poisoning within the stated scope of each defense. On 10 subjects of the CMU Keystroke Dynamics Benchmark Dataset, encrypted federated training matches centralized training (91.94% versus 91.84%) and reaches a verification equal error rate of 11.2%. Hyperledger Caliper measures 36.2 to 42.5 transactions per second per sidechain for request submission. Encrypted evaluation takes 1.97 s per request on two virtual CPUs and is the main throughput limit, while BLS signing, verification and threshold decryption add only milliseconds.",
@@ -599,30 +615,5 @@
     ],
     "ai_summary": "Frontier multimodal language agents such as GPT-6 Astra have demonstrated strong capabilities in controlling robots directly via low-level numerical actions without high-level primitives. However, existing benchmarks report only episode-level success rates, which show neither how these agents succeed nor where they fail.",
     "selected_date": "2026-11-20"
-  },
-  {
-    "id": "2611.24494v1",
-    "title": "RECLAIM: Robot-Vision-Informed Adversarial Patch Defense via Embodied Attention Feedback",
-    "summary": "Vision-language-action policies control embodied agents through a perception-action loop grounded in physical interaction, where adversarial patches can corrupt action predictions and thereby alter subsequent observations. To mitigate these threats, many existing defenses rely on policy adaptation or auxiliary models, but require additional training or inference. We introduce RECLAIM, a training-free, inference-time defense that uses a frozen VLA's own attention response to local visual interventions to guide purification during closed-loop embodied manipulation. Our key insight is that attention changes induced by local edits provide feedback for choosing where and how to purify as the robot interacts with its environment. RECLAIM combines this feedback with robot geometry to refine patch localization and select local treatments, then revalidates them as the agent's embodied actions change the observed scene. We evaluate RECLAIM against patches generated by four adversarial attack methods across multiple manipulation task suites under frozen VLA control. Under adversarial patch attacks, RECLAIM succeeds in at least one rollout on 95% of the evaluated tasks and raises rollout success on LIBERO-Object from 0% without defense to 70.0%. Its mean decision time is only 548.9 ms per control step. These results highlight policy-guided visual purification as an effective approach to defending embodied agents against adversarial patches and recovering closed-loop task execution.",
-    "published": "2026-11-18T14:24:10Z",
-    "link": "http://arxiv.org/abs/2611.24494v1",
-    "authors": [
-      "Jiayou Zhu",
-      "Peng Guo",
-      "Litian Zhang",
-      "Xinze Shi",
-      "Yuting Zhang",
-      "Zelong Yu",
-      "Yize Tian",
-      "Jirong Liu",
-      "Zifeng Kang"
-    ],
-    "categories": [
-      "cs.RO",
-      "cs.CR",
-      "cs.CV"
-    ],
-    "ai_summary": "Vision-language-action policies control embodied agents through a perception-action loop grounded in physical interaction, where adversarial patches can corrupt action predictions and thereby alter subsequent observations. To mitigate these threats, many existing defenses rely on policy adaptation or auxiliary models, but require additional training or inference.",
-    "selected_date": "2026-11-19"
   }
 ]
