@@ -1,5 +1,25 @@
 [
   {
+    "id": "2612.41413v1",
+    "title": "A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking",
+    "summary": "Open Banking exposes customer-permissioned accounts to licensed third parties through application programming interfaces (APIs), yet customers often authenticate with stored passwords or bearer artifacts that impersonate their holder when stolen. NIPoK-SE is a privacy-preserving framework that removes this class of credential: the customer proves knowledge of a long-term secret with a Schnorr non-interactive proof of knowledge (NIPoK) over edwards25519, and the bank stores only the public key, so, under the discrete-logarithm assumption in the random oracle model, a credential-database leak yields no impersonation capability. By design, the witness stays in a sealed software wallet (authenticated encryption with an off-heap key; client device assumed uncompromised), and the Fiat-Shamir challenge binds every proof to a one-time nonce, the server's Transport Layer Security endpoint, and both identities. A Security Envelope integrates the proof into the OAuth 2.0 flow with pushed authorization requests, proof keys for code exchange, signed responses, and certificate-bound tokens. Formal assurance spans three tiers: the $\u03a3$-protocol core is machine-checked in EasyCrypt, the composed authentication step is bounded in CryptoVerif, and all seven end-to-end ProVerif queries hold; the models omit the prover identifier. On one workstation, verification takes 67.2 $\u03bc$s, within 5% of an Ed25519 check, in a 96-byte payload ${\\approx}35\\times$ smaller than a post-quantum baseline. Over six replicate blocks, NIPoK-SE serves 83-87 journeys/s at the testbed limit, like the application-layer signature baselines, and 1.2-4.6 times password login, depending on its Argon2id parameters, with median 99th-percentile latency below 120 ms across the 30-60% operating band, without emulated wide-area delay.",
+    "published": "2026-12-24T18:46:06Z",
+    "link": "http://arxiv.org/abs/2612.41413v1",
+    "authors": [
+      "Dong Bui-Huu",
+      "Thang Trinh-Cao",
+      "Vinh Pham-An",
+      "Tan Le-Nhat",
+      "Khuong Nguyen-An"
+    ],
+    "categories": [
+      "cs.CR",
+      "cs.NI"
+    ],
+    "ai_summary": "Open Banking exposes customer-permissioned accounts to licensed third parties through application programming interfaces (APIs), yet customers often authenticate with stored passwords or bearer artifacts that impersonate their holder when stolen. NIPoK-SE is a privacy-preserving framework that removes this class of credential: the customer proves knowledge of a long-term secret with a Schnorr non-interactive proof of knowledge (NIPoK) over edwards25519, and the bank stores only the public key, so, under the discrete-logarithm assumption in the random oracle model, a credential-database leak yields no impersonation capability.",
+    "selected_date": "2026-12-25"
+  },
+  {
     "id": "2612.39537v1",
     "title": "Multimodal Strategic Classification Under Asymmetric Costs",
     "summary": "Modern screening and valuation systems, such as used-vehicle appraisal and rental pricing, combine modalities with severely asymmetric manipulation costs. Rewriting descriptions is nearly free, whereas falsifying verified platform histories or imagery remains prohibitively expensive. In mixed populations of honest and strategic users, empirical risk minimization can leave classifiers vulnerable to manipulation. Strategically robust linear classifiers must increasingly downweight low-cost modalities, potentially sacrificing accuracy on honest users. Adversarially trained neural networks can also remain vulnerable when local gradient search misses distant, low-cost manipulations. We prove that when low-cost modalities are freely manipulable and high-cost ones are immutable, the Bayes-optimal rule is an anchor-gated conjunction coupling an adaptive high-cost gate with a joint classifier. To realize this structure under finite costs, we propose Anchor-Gated Minimum (AG-Min), a concave conjunction of two linear classifiers trained via an exact closed-form dual, and extend it to neural networks where the gate provably bounds the score attainable through manipulation. Across seven datasets, linear AG-Min trained end to end and AG-Min-NL each outperform the best baseline in their class on 18 of 21 settings. We further validate AG-Min with actual text manipulation via LLM-simulated strategic rewriting of fraudulent job postings.",
@@ -591,25 +611,5 @@
     ],
     "ai_summary": "Benchmarks for AI-based coding agents are a staple of the current AI landscape, because they are the leading way to measure the performance of LLMs. Their scores guide business and research decisions.",
     "selected_date": "2026-11-23"
-  },
-  {
-    "id": "2611.26553v1",
-    "title": "Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)",
-    "summary": "Agents based on large language models (LLMs) can now delete files and send payments on behalf of their users. News media reports routinely describe failures of these agents (e.g., Replit's coding agent deleting a production database), but a report often only says what went wrong and rarely (in)validates the incident or finds its root cause. Incident catalogs collect these reports, and benchmarks record whether agents fail, but neither replicates an incident nor tests the cause its report might identify. In this paper, we present ROGUE-AI (Replication of Agentic Security Events: Audit and Investigation), a multi-agent framework that closes the above gap and rebuilds each reported incident offline together with a matched control that lacks only the blamed cause, and runs agents on both. Our results suggest that ROGUE-AI is able to reproduce the reported harm in 89% of its 108 attempted replications. Agents built on five current GPT, Claude, Gemini and DeepSeek models made the reported mistake in 18% to 33% of runs, against at most 1% without the blamed cause. Of the 72 incidents with real-world harm, 62 had no underlying attacker, and in these, agents did what their task asked for but missed an ordinary hazard, such as a database shared with the live site. Replications without an attacker caused more harm than replications of prompt injection for all five models. Defenses against prompt injection look for injected instructions, but these replications contain none. Further, a warning after each tool output that names the hazard and its consequence lowered harm for all five models, whereas a note of the same length that does not mention the hazard left most of the harm in place. Built from real incidents, the ROGUE-AI replications form a reusable audit framework that vendors can rerun before each new release.",
-    "published": "2026-11-19T18:23:35Z",
-    "link": "http://arxiv.org/abs/2611.26553v1",
-    "authors": [
-      "Mengxiao Wang",
-      "Mahbub Alam",
-      "Kalyan Nakka",
-      "Nitesh Saxena"
-    ],
-    "categories": [
-      "cs.CR",
-      "cs.AI",
-      "cs.MA"
-    ],
-    "ai_summary": "Agents based on large language models (LLMs) can now delete files and send payments on behalf of their users. News media reports routinely describe failures of these agents (e.g., Replit's coding agent deleting a production database), but a report often only says what went wrong and rarely (in)validates the incident or finds its root cause.",
-    "selected_date": "2026-11-22"
   }
 ]
