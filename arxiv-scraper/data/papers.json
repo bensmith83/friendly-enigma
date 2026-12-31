@@ -1,5 +1,22 @@
 [
   {
+    "id": "2612.48958v1",
+    "title": "How Robust are Diffusion Classifiers to Data Poisoning Attacks?",
+    "summary": "Diffusion classifiers (DCs) classify based on class-conditional reconstruction errors and have demonstrated promising robustness to test-time adversarial attacks. However, their robustness to training-time poisoning has been unexplored beyond specific settings. In this work, we initiate a systematic study of the robustness of DCs to data poisoning. We first evaluate DCs against targeted clean-label, backdoor, and indiscriminate poisoning attacks using accuracy-matched ResNets as a baseline. We find that both targeted clean-label and backdoor attacks are considerably less successful when applied to DCs fine-tuned from clean checkpoints, and indiscriminate poisoning is also less successful in both white-box and black-box (ResNet-to-DC transfer) settings. On the other hand, DCs do not exhibit the same level of resistance to random label flipping, since in this scenario the corrupted labels cannot be eliminated through denoising. Second, we examine why DCs are more robust against poisoning. We find that poisoning causes much smaller shifts in the decision margins of DCs than in ResNets, even though DCs do not have wider clean margins. We also offer evidence that this smaller margin shift cannot be fully explained by stochastic gradient obfuscation. Third, inspired by these findings, we propose DiffPoison, a targeted clean-label attack designed specifically for the DC's reconstruction-based decision mechanism. DiffPoison achieves representation collisions across multiple U-Net layers, at different noise levels. We test DiffPoison across datasets and DC architectures. With 2% poisoned CIFAR-10 training data at $\\ell_\\infty=16/255$, it flips 28/50 targets, whereas existing targeted clean-label attacks succeed on at most 7/50 targets. Furthermore, on CIFAR-100, at the attack budget of $\\ell_\\infty=16/255$, it flips 28/50 targets, compared to at most 20/50 for other attacks.",
+    "published": "2026-12-30T17:44:21Z",
+    "link": "http://arxiv.org/abs/2612.48958v1",
+    "authors": [
+      "Mohammad Hosseinpour",
+      "Mohammad Mahmoody"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.CR"
+    ],
+    "ai_summary": "Diffusion classifiers (DCs) classify based on class-conditional reconstruction errors and have demonstrated promising robustness to test-time adversarial attacks. However, their robustness to training-time poisoning has been unexplored beyond specific settings.",
+    "selected_date": "2026-12-31"
+  },
+  {
     "id": "2612.46938v1",
     "title": "When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates",
     "summary": "Truncating a pretrained speech encoder reduces inference cost in speech deepfake detection, but its impact on robustness to neural audio coding remains unclear. We investigate this trade-off by truncating a frozen WavLM Large encoder at different depths and training a separate attentive statistics pooling head for each. Retaining the first third of the encoder reduces median inference latency by 46\\% and achieves a mean equal error rate (EER) of 4.47\\% on the ASVspoof 2021 deepfake benchmark. Through paired evaluations of the same utterances, we find that increasing encoder depth reduces EER under EnCodec but increases it under Descript Audio Codec at 6 kb/s. Doubling the EnCodec bitrate reverses the EER ranking between the two depths, while the deeper detector consistently produces fewer false alarms at the original decision thresholds.",
@@ -592,23 +609,5 @@
     ],
     "ai_summary": "Large vision-language models (LVLMs) have demonstrated impressive capabilities in handling multi-modal downstream tasks, gaining increasing popularity. However, recent studies show that LVLMs are susceptible to both intentional and inadvertent attacks.",
     "selected_date": "2026-11-29"
-  },
-  {
-    "id": "2611.34939v1",
-    "title": "A Mesh for Every Moment",
-    "summary": "We present MEMO (a Mesh for Every MOment), a method that reconstructs the geometry of complete dynamic scenes, captured by multiple synchronized cameras, and extracts a mesh at every frame. Existing dynamic Gaussian splatting methods either model appearance alone or target isolated objects segmented by foreground masks, and all of them recover meshes by TSDF fusion or Poisson reconstruction, whose fixed grids limit the detail they can capture. At the core of MEMO is a per-Gaussian motion model inspired by Gaussian processes, which represents each Gaussian's position and rotation over time as a combination of temporal Gaussian kernels. The model keeps every Gaussian a valid surface element throughout the sequence and carries an implicit representation of the dynamic geometry, so a mesh can be derived at any time from a field defined by the Gaussians. Although common in real captures, large and fast motion poses a challenge that dynamic Gaussian splatting methods usually overlook. To account for it, we design a track-based initialization scheme that fits each Gaussian's initial trajectory to point tracks in closed form. We evaluate MEMO on Blender-Moments, a new benchmark of nine animated scenes with ground-truth meshes at every frame, and on two real-world datasets. MEMO reconstructs the most accurate geometry among state-of-the-art methods, and remains competitive in novel-view synthesis and training time. Project page: https://memo-4d.github.io",
-    "published": "2026-11-25T18:59:45Z",
-    "link": "http://arxiv.org/abs/2611.34939v1",
-    "authors": [
-      "Roy Or-El",
-      "Jeong Joon Park",
-      "Ira Kemelmacher-Shlizerman"
-    ],
-    "categories": [
-      "cs.CV",
-      "cs.GR"
-    ],
-    "ai_summary": "We present MEMO (a Mesh for Every MOment), a method that reconstructs the geometry of complete dynamic scenes, captured by multiple synchronized cameras, and extracts a mesh at every frame. Existing dynamic Gaussian splatting methods either model appearance alone or target isolated objects segmented by foreground masks, and all of them recover meshes by TSDF fusion or Poisson reconstruction, whose fixed grids limit the detail they can capture.",
-    "selected_date": "2026-11-28"
   }
 ]
