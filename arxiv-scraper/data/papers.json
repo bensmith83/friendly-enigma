@@ -1,5 +1,23 @@
 [
   {
+    "id": "2612.50347v1",
+    "title": "A NetFlow Benchmark House of Cards? Cumulative Feature Ablation in Intrusion Detection",
+    "summary": "A field that separates attack traffic from benign traffic in flow-based network intrusion detection can also reflect the service layout or attack schedule of the benchmark. We examine how much of the reported NetFlow score survives the cumulative removal of service and protocol information, stack and application metadata, and absolute capture time. The study covers four benchmark families, three NetFlow generations and nine classifiers evaluated separately for binary and multiclass classification. The 648 evaluations form 216 score traces. Median attack-class F1 changed from 0.9940 to 0.9924, while median multiclass macro-F1 changed from 0.4809 to 0.3569. The net drop was larger for multiclass classification in 17 of 24 comparisons by dataset release and model family. When we summed the declines across stages without offsetting them against gains, the number rose to 21. For the neural networks in the third generation, removing the two timestamps coincided with median within-classifier drops in multiclass macro-F1 of 0.2653 on ToN-IoT and 0.2545 on CICIDS2018. On BoT-IoT, both model families obtained higher median multiclass scores after the same removal. Because duplicate removal followed feature selection, different flows could enter the scoring partitions at successive stages. The neural networks and XGBoost also used these partitions for early stopping. Under this protocol, we cannot determine how much of each decline was due to the removed fields alone.",
+    "published": "2026-12-31T12:15:44Z",
+    "link": "http://arxiv.org/abs/2612.50347v1",
+    "authors": [
+      "Lilia-Eliana Popescu-Apreutesei",
+      "Mihai-Sorin Iosupescu",
+      "Sabina-Cristiana Necula"
+    ],
+    "categories": [
+      "cs.CR",
+      "cs.LG"
+    ],
+    "ai_summary": "A field that separates attack traffic from benign traffic in flow-based network intrusion detection can also reflect the service layout or attack schedule of the benchmark. We examine how much of the reported NetFlow score survives the cumulative removal of service and protocol information, stack and application metadata, and absolute capture time.",
+    "selected_date": "2027-01-01"
+  },
+  {
     "id": "2612.48958v1",
     "title": "How Robust are Diffusion Classifiers to Data Poisoning Attacks?",
     "summary": "Diffusion classifiers (DCs) classify based on class-conditional reconstruction errors and have demonstrated promising robustness to test-time adversarial attacks. However, their robustness to training-time poisoning has been unexplored beyond specific settings. In this work, we initiate a systematic study of the robustness of DCs to data poisoning. We first evaluate DCs against targeted clean-label, backdoor, and indiscriminate poisoning attacks using accuracy-matched ResNets as a baseline. We find that both targeted clean-label and backdoor attacks are considerably less successful when applied to DCs fine-tuned from clean checkpoints, and indiscriminate poisoning is also less successful in both white-box and black-box (ResNet-to-DC transfer) settings. On the other hand, DCs do not exhibit the same level of resistance to random label flipping, since in this scenario the corrupted labels cannot be eliminated through denoising. Second, we examine why DCs are more robust against poisoning. We find that poisoning causes much smaller shifts in the decision margins of DCs than in ResNets, even though DCs do not have wider clean margins. We also offer evidence that this smaller margin shift cannot be fully explained by stochastic gradient obfuscation. Third, inspired by these findings, we propose DiffPoison, a targeted clean-label attack designed specifically for the DC's reconstruction-based decision mechanism. DiffPoison achieves representation collisions across multiple U-Net layers, at different noise levels. We test DiffPoison across datasets and DC architectures. With 2% poisoned CIFAR-10 training data at $\\ell_\\infty=16/255$, it flips 28/50 targets, whereas existing targeted clean-label attacks succeed on at most 7/50 targets. Furthermore, on CIFAR-100, at the attack budget of $\\ell_\\infty=16/255$, it flips 28/50 targets, compared to at most 20/50 for other attacks.",
@@ -588,26 +606,5 @@
     ],
     "ai_summary": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared coordinate frame essential.",
     "selected_date": "2026-11-30"
-  },
-  {
-    "id": "2611.34467v1",
-    "title": "Attacking Hard-Label Large Vision-Language Models with Model-Sensitive Adversarial Patch Designs",
-    "summary": "Large vision-language models (LVLMs) have demonstrated impressive capabilities in handling multi-modal downstream tasks, gaining increasing popularity. However, recent studies show that LVLMs are susceptible to both intentional and inadvertent attacks. Existing attackers ideally optimize adversarial perturbations with backpropagated gradients from LVLMs, thus limiting their scalability in practical scenarios as real-world LVLM applications will not provide any LVLM's gradient or details. Motivated by this research gap and counter-practical phenomenon, we propose a novel hard-label attack method for LVLMs, named HardPatch, to generate visual adversarial patches by solely querying the model. Our method provides deeper insights into how to investigate the vulnerability of LVLMs in local visual regions and generate corresponding adversarial substitution under the practical yet challenging hard-label setting. Specifically, we first split each image into uniform patches and mask each of them to individually assess their sensitivity to the LVLM model. Then, according to the descending order of sensitive scores, we iteratively select the most vulnerable patch to initialize noise and estimate gradients with further additive random noises for optimization. In this manner, multiple patches are perturbed until the altered image satisfies the adversarial condition. Extensive LVLM models and datasets are evaluated to demonstrate the adversarial nature of HardPatch. Our empirical observations suggest that with appropriate patch substitution and optimization, HardPatch can craft effective adversarial images to attack hard-label LVLMs.",
-    "published": "2026-11-25T14:36:46Z",
-    "link": "http://arxiv.org/abs/2611.34467v1",
-    "authors": [
-      "Nian Ai",
-      "Guangke Chen",
-      "Xiaowen Cai",
-      "Zhongliang Guo",
-      "Daizong Liu",
-      "Pan Zhou",
-      "Ognjen Arandjelovi\u0107"
-    ],
-    "categories": [
-      "cs.CV"
-    ],
-    "ai_summary": "Large vision-language models (LVLMs) have demonstrated impressive capabilities in handling multi-modal downstream tasks, gaining increasing popularity. However, recent studies show that LVLMs are susceptible to both intentional and inadvertent attacks.",
-    "selected_date": "2026-11-29"
   }
 ]
