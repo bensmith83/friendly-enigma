@@ -1,5 +1,22 @@
 [
   {
+    "id": "2612.51060v1",
+    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+    "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is extensively evaluated against state-of-the-art adversarial training methods across multiple datasets (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100), various deep learning architectures, diverse aggregation algorithms (FedAvg, FedProx), and varying client densities under both IID and non-IID settings. The experimental results demonstrate that ARM-FAT systematically outperforms or remains highly competitive with existing defense baselines against a wide spectrum of adversarial attacks. Ultimately, ARM-FAT presents a highly scalable and robust defense framework, ensuring the reliability of FL systems in real-world scenarios. The official implementation of ARM-FAT is available at https://github.com/Skyress1/ARM-FAT.",
+    "published": "2026-12-31T18:17:09Z",
+    "link": "http://arxiv.org/abs/2612.51060v1",
+    "authors": [
+      "Ey\u00fcpcan \u00c7elik",
+      "Mehmet Kemal G\u00fcll\u00fc"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.CR"
+    ],
+    "ai_summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks.",
+    "selected_date": "2027-01-02"
+  },
+  {
     "id": "2612.50347v1",
     "title": "A NetFlow Benchmark House of Cards? Cumulative Feature Ablation in Intrusion Detection",
     "summary": "A field that separates attack traffic from benign traffic in flow-based network intrusion detection can also reflect the service layout or attack schedule of the benchmark. We examine how much of the reported NetFlow score survives the cumulative removal of service and protocol information, stack and application metadata, and absolute capture time. The study covers four benchmark families, three NetFlow generations and nine classifiers evaluated separately for binary and multiclass classification. The 648 evaluations form 216 score traces. Median attack-class F1 changed from 0.9940 to 0.9924, while median multiclass macro-F1 changed from 0.4809 to 0.3569. The net drop was larger for multiclass classification in 17 of 24 comparisons by dataset release and model family. When we summed the declines across stages without offsetting them against gains, the number rose to 21. For the neural networks in the third generation, removing the two timestamps coincided with median within-classifier drops in multiclass macro-F1 of 0.2653 on ToN-IoT and 0.2545 on CICIDS2018. On BoT-IoT, both model families obtained higher median multiclass scores after the same removal. Because duplicate removal followed feature selection, different flows could enter the scoring partitions at successive stages. The neural networks and XGBoost also used these partitions for early stopping. Under this protocol, we cannot determine how much of each decline was due to the removed fields alone.",
@@ -587,24 +604,5 @@
     ],
     "ai_summary": "Most existing research on secure code generation for Large Language Models (LLMs) heavily relies on disclosed vulnerability reports or synthetic datasets for fine-tuning. This approach frequently overlooks the diverse, secure coding practices that emerge naturally during real-world software development.",
     "selected_date": "2026-12-03"
-  },
-  {
-    "id": "2611.37946v1",
-    "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
-    "summary": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared coordinate frame essential. Recent feed-forward models make dense reconstruction from dynamic multi-camera video increasingly accessible, but plausible predictions alone do not ensure geometric consistency. Optimization-based methods further refine dynamic multi-camera reconstructions, yet substantial errors remain in camera estimation and scene geometry. We introduce Jojo4D, a robust framework for reconstructing dynamic scenes from as few as two synchronized, uncalibrated cameras. Starting from feed-forward estimates, Jojo4D jointly refines camera intrinsics, poses, and sparse geometry through robust bundle adjustment on tracks built from dense matches. These tracks exploit complementary constraints: synchronized views constrain static and moving surfaces alike, while stationary points connect observations across time. With the refined cameras fixed, we triangulate reliable anchors and align feed-forward point maps to them, extending reconstruction into regions without reliable matches. To assess both camera recovery and dense reconstruction, we establish a unified benchmark under a common protocol across seven real and synthetic datasets with varying camera counts and motion. Jojo4D substantially reduces camera estimation errors and delivers higher average dense-reconstruction F1 scores than feed-forward and optimization-based baselines. Project page available at https://ethz-vlg.github.io/jojo4d/.",
-    "published": "2026-11-27T18:59:01Z",
-    "link": "http://arxiv.org/abs/2611.37946v1",
-    "authors": [
-      "Johannes Weidenfeller",
-      "Frano Raji\u010d",
-      "Dante Boeri",
-      "Sergey Prokudin",
-      "Siyu Tang"
-    ],
-    "categories": [
-      "cs.CV"
-    ],
-    "ai_summary": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared coordinate frame essential.",
-    "selected_date": "2026-11-30"
   }
 ]
